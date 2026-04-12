@@ -1,1 +1,20 @@
+LaTeX (MiKTeX)
+SageMath (version 10.6)
+  • Executed via:
+    - Jupyter Notebook or
+    - CoCalc cloud environment
+MATLAB (R2025b)
 
+
+Required LaTeX packages:
+- amsmath
+- amssymb
+- graphicx
+- tabularx
+- xltabular
+- apacite
+- biblatex
+
+Programming/Computation:
+- MATLAB (for optimization and scheduling algorithms)
+- SageMath (for graph-theoretic computations and validation)
