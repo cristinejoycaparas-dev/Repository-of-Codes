@@ -12,6 +12,7 @@ Required LaTeX packages:
 - graphicx
 - tabularx
 - xltabular
+- makecell
 - apacite
 - biblatex
 
