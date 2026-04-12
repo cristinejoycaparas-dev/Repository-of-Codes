@@ -1,0 +1,104 @@
+%%%%%%%%%%%%%%%%%%%-D O  N O T  D E L E T E-%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%                                                            %%
+%%  BulSU BS Math Exposition Paper                            %%
+%%  LateX Template (MainExpo.tex)                             %%
+%%  Version 2026-01 (05 April 2026)                           %%
+%%                                                            %%
+%%  Load usepackage{bulsuexpo}                                %%
+%%  This template is for the use of BS Math students of       %%
+%%  the Collge of Sicence, Bulacan State University           %%
+%%  in typsetting their undergraduate exposition paper.       %%
+%%                                                            %%
+%%  Original Author:                                          %%
+%%  Harris R. Dela Cruz                                       %%
+%%  Bulacan State University                                  %%
+%%  e-mail: harris.delacruz@bulsu.edu.ph                      %%
+%%                                                            %%
+%%  Permission: Any student of the University is hereby given %%
+%%  permission to use this template and the accompanying      %%
+%%  bulsuexpo.sty files provided the original author is given %%
+%%  due acknwledgement.                                       %%
+%%                                                            %%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%-D O  N O T  D E L E T E-%%%%%%%%%%%%%%%%%%%%
+\documentclass[a4paper,12pt]{article}
+%%%%%%%%%%%%%%%%%%%%%%%
+%% PACKAGES          %%
+%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{bulsuexpo}
+\usepackage{csquotes}
+\usepackage[style=apa,defernumbers=true]{biblatex}
+\DeclareLanguageMapping{american}{american-apa}
+\addbibresource{reference.bib} %filename of your .bib database % this file must be in the same folder as the Main Thesis file
+\usepackage{graphicx}
+	\graphicspath{{Figures/}}	% change graphic path to a folder named Figure located inside the MainExpo folder % Comment it out if no such folder exist
+\usepackage{tabularx,multicol,multirow,booktabs,array}
+\usepackage{amsmath, amssymb}
+\usepackage{xltabular}
+\usepackage{tabularx}
+\usepackage{makecell}
+\usepackage{caption,subcaption}
+\usepackage[hidelinks]{hyperref}
+\usepackage{lipsum}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% EXPOSITION DETAILS   %%
+%%%%%%%%%%%%%%%%%%%%%%%%%%
+\title{%
+A Graph Theoretic Mathematical Model for Class Scheduling and Room Recommendation of College of Science in Federizo Hall during the 1st Semester A.Y. 2025-2026
+
+}
+\author{%
+	Cristine Joy Caparas\\ 
+	Jovelyn Carpentero\\ 
+	Risha Mae De Luna\\ 
+	Mark John Anthony Gingco\\
+	Mary Gracielle Porras\\
+	Mary Louise Reyes
+}
+\authorsurnames{Caparas, Carpentero, De Luna, Gingco, Porras, Reyes}
+\course{Mathematical Modeling}
+\degree{Bachelor of Science in Mathematics} 
+\specialization{Applied Statistics}
+\professor{Mr. Aarhus M. Dela Cruz}
+\semester{2nd Semester, AY 2025--2026}
+
+\begin{document}
+%%%%%%%%%%%%%%%%%%%%%%%%
+%%  FORMATTING        %%
+%%%%%%%%%%%%%%%%%%%%%%%%
+\doublespacing
+\setlength{\parindent}{0.5in}
+\setlength{\parskip}{0.5\baselineskip}
+\tolerance=1
+\emergencystretch=\maxdimen
+\hyphenpenalty=9999
+\hbadness=9999
+
+%%%%%%%%%%%%%%%%%%%%%%%%
+%%  FRONT MATTER      %%
+%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{frontmatter}
+	\maketitle
+	\tableofcontents
+	\input{abstract}
+\end{frontmatter}
+
+%%%%%%%%%%%%%%%%%%%%%%%%
+%%  MAIN MATTER       %%
+%%%%%%%%%%%%%%%%%%%%%%%%
+\input{01-problem}
+\input{02-foundation}
+\input{03-methodology}
+\input{04-results}
+\input{05-conclusion}
+
+%%%%%%%%%%%%%%%%%%%%%%%%
+%% BACK MATTER        %%
+%%%%%%%%%%%%%%%%%%%%%%%%
+\printbibliography[heading=references,title={References}]
+\input{appendix}
+	
+\end{document}
