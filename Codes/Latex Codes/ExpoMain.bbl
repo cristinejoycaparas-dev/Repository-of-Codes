@@ -1,0 +1,1074 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global}
+    \entry{Biswas2023}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=825a83ce02c225a3dc332f391381e3c1}{%
+           family={Biswas},
+           familyi={B\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cfcf28815c2bec834d94202e38ab78dc}{%
+           family={Nusrat},
+           familyi={N\bibinitperiod},
+           given={S.\bibnamedelimi A.},
+           giveni={S\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ddbfb84818d66f456c7898aebad5e6ae}{%
+           family={Sharmin},
+           familyi={S\bibinitperiod},
+           given={N.},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7f4d4de3640c56f6bb20fb1e0f2782f1}{%
+           family={Rahman},
+           familyi={R\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{83006d09749aa5a952f3c4e084399f59}
+      \strng{fullhash}{67fe79065e8a73a0cb0519fb2b21da1d}
+      \strng{bibnamehash}{67fe79065e8a73a0cb0519fb2b21da1d}
+      \strng{authorbibnamehash}{67fe79065e8a73a0cb0519fb2b21da1d}
+      \strng{authornamehash}{83006d09749aa5a952f3c4e084399f59}
+      \strng{authorfullhash}{67fe79065e8a73a0cb0519fb2b21da1d}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Intelligent Systems and Applications}
+      \field{number}{3}
+      \field{title}{Graph coloring in university timetable scheduling}
+      \field{volume}{15}
+      \field{year}{2023}
+      \field{pages}{16\bibrangedash 32}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.5815/ijisa.2023.03.02
+      \endverb
+    \endentry
+    \entry{JensenToft1994}{book}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=22f27a69e50ed7efe31a820c5cd99a66}{%
+           family={Jensen},
+           familyi={J\bibinitperiod},
+           given={Tommy\bibnamedelima R.},
+           giveni={T\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fb6866b45c77ec5f5f381b62aebe01ba}{%
+           family={Toft},
+           familyi={T\bibinitperiod},
+           given={Bjarne},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Wiley}%
+      }
+      \strng{namehash}{f393b890c8996bb4c0112dc2a54f15b7}
+      \strng{fullhash}{f393b890c8996bb4c0112dc2a54f15b7}
+      \strng{bibnamehash}{f393b890c8996bb4c0112dc2a54f15b7}
+      \strng{authorbibnamehash}{f393b890c8996bb4c0112dc2a54f15b7}
+      \strng{authornamehash}{f393b890c8996bb4c0112dc2a54f15b7}
+      \strng{authorfullhash}{f393b890c8996bb4c0112dc2a54f15b7}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Graph Coloring Problems}
+      \field{year}{1994}
+      \verb{doi}
+      \verb 10.1002/9781118032497
+      \endverb
+    \endentry
+    \entry{KehSarmiento2024}{misc}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=eda5ac7825eeb984be1a75b4682e5a07}{%
+           family={Keh},
+           familyi={K\bibinitperiod},
+           given={A.\bibnamedelimi M.},
+           giveni={A\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d51a8a87cd6dc8a41becd7c63f3384eb}{%
+           family={Sarmiento},
+           familyi={S\bibinitperiod},
+           given={J.\bibnamedelimi R.},
+           giveni={J\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{23fdf259e98029f1c110f3366996f578}
+      \strng{fullhash}{23fdf259e98029f1c110f3366996f578}
+      \strng{bibnamehash}{23fdf259e98029f1c110f3366996f578}
+      \strng{authorbibnamehash}{23fdf259e98029f1c110f3366996f578}
+      \strng{authornamehash}{23fdf259e98029f1c110f3366996f578}
+      \strng{authorfullhash}{23fdf259e98029f1c110f3366996f578}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Automated class scheduling system for Aemilianum College Inc.}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://www.globalscienticjournal.com/researchpaper/AUTOMATED_CLASS_SCHEDULING_SYSTEM_FOR_AEMILIANUM_COLLEGE_INC_.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.globalscienticjournal.com/researchpaper/AUTOMATED_CLASS_SCHEDULING_SYSTEM_FOR_AEMILIANUM_COLLEGE_INC_.pdf
+      \endverb
+    \endentry
+    \entry{Kobourov2017}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=94f60f08e1c4d544d6ce3b9e40e1b9ce}{%
+           family={Kobourov},
+           familyi={K\bibinitperiod},
+           given={Stephen\bibnamedelima G.},
+           giveni={S\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dcc481e5f0f93decdb2d900f09ee1ae0}{%
+           family={Liotta},
+           familyi={L\bibinitperiod},
+           given={Giacomo},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7d280fb38c0e2fc3e75172ed46494417}{%
+           family={Montecchiani},
+           familyi={M\bibinitperiod},
+           given={Fabrizio},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{66e5ee210fb90213473dcd7f940e5131}
+      \strng{fullhash}{16f558c1e59bbb9a3dc228c0590f988e}
+      \strng{bibnamehash}{16f558c1e59bbb9a3dc228c0590f988e}
+      \strng{authorbibnamehash}{16f558c1e59bbb9a3dc228c0590f988e}
+      \strng{authornamehash}{66e5ee210fb90213473dcd7f940e5131}
+      \strng{authorfullhash}{16f558c1e59bbb9a3dc228c0590f988e}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Computer Science Review}
+      \field{title}{An annotated bibliography on 1-planarity}
+      \field{volume}{25}
+      \field{year}{2017}
+      \field{pages}{49\bibrangedash 67}
+      \range{pages}{19}
+      \verb{doi}
+      \verb 10.1016/j.cosrev.2017.06.002
+      \endverb
+    \endentry
+    \entry{Malviya2024}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=f7287f1c8478eda7b5556faad0dbad5f}{%
+           family={Malviya},
+           familyi={M\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c97e20d46f11401da75be581494fe149}{%
+           family={Agrawal},
+           familyi={A\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a545bd13ef1e9c1672bfb284155fc1ad}{%
+           family={Kumar},
+           familyi={K\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6f2c17b200925907e2c1dbf977fee90e}
+      \strng{fullhash}{3b47b7206696c62a47df6f7a113608e6}
+      \strng{bibnamehash}{3b47b7206696c62a47df6f7a113608e6}
+      \strng{authorbibnamehash}{3b47b7206696c62a47df6f7a113608e6}
+      \strng{authornamehash}{6f2c17b200925907e2c1dbf977fee90e}
+      \strng{authorfullhash}{3b47b7206696c62a47df6f7a113608e6}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{ShodhKosh Journal of Visual and Performing Arts}
+      \field{number}{3}
+      \field{title}{Graph coloring algorithm for course timetable scheduling problem}
+      \field{volume}{5}
+      \field{year}{2024}
+      \verb{doi}
+      \verb 10.29121/shodhkosh.v5.i3.2024.2182
+      \endverb
+    \endentry
+    \entry{Mandal2020}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=46ebf020f4b4a36519bd3e5703f7becc}{%
+           family={Mandal},
+           familyi={M\bibinitperiod},
+           given={A.\bibnamedelimi K.},
+           giveni={A\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=09f1ac535ef71ecba65cc5a92fe778c3}{%
+           family={Kahar},
+           familyi={K\bibinitperiod},
+           given={M.\bibnamedelimi N.\bibnamedelimi M.},
+           giveni={M\bibinitperiod\bibinitdelim N\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=03cc328a74f2098436639f77227db79a}{%
+           family={Kendall},
+           familyi={K\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{35fb3dc39d185e099c8df8e500d24290}
+      \strng{fullhash}{7fd76e84fd7abf05fa0075a052664492}
+      \strng{bibnamehash}{7fd76e84fd7abf05fa0075a052664492}
+      \strng{authorbibnamehash}{7fd76e84fd7abf05fa0075a052664492}
+      \strng{authornamehash}{35fb3dc39d185e099c8df8e500d24290}
+      \strng{authorfullhash}{7fd76e84fd7abf05fa0075a052664492}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Computation}
+      \field{number}{2}
+      \field{title}{Addressing examination timetabling problem using a partial exams approach in constructive and improvement}
+      \field{volume}{8}
+      \field{year}{2020}
+      \field{pages}{46}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/computation8020046
+      \endverb
+    \endentry
+    \entry{Moghimi2025}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=3610452a3a2961f3e3e807c8e1eba2ad}{%
+           family={Moghimi},
+           familyi={M\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3610452a3a2961f3e3e807c8e1eba2ad}
+      \strng{fullhash}{3610452a3a2961f3e3e807c8e1eba2ad}
+      \strng{bibnamehash}{3610452a3a2961f3e3e807c8e1eba2ad}
+      \strng{authorbibnamehash}{3610452a3a2961f3e3e807c8e1eba2ad}
+      \strng{authornamehash}{3610452a3a2961f3e3e807c8e1eba2ad}
+      \strng{authorfullhash}{3610452a3a2961f3e3e807c8e1eba2ad}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Information Systems Engineering \& Management}
+      \field{number}{39s}
+      \field{title}{Designing an optimal scheduling framework for balancing lecturer workload and student timetables in large academic institutions: A case study of Ankara Medipol University, Türkiye}
+      \field{volume}{10}
+      \field{year}{2025}
+      \field{pages}{469\bibrangedash 496}
+      \range{pages}{28}
+      \verb{doi}
+      \verb 10.52783/jisem.v10i39s.7188
+      \endverb
+    \endentry
+    \entry{Ouassou2025}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=f596d4c40c9f4d347099074a2f6ea379}{%
+           family={Ouassou},
+           familyi={O\bibinitperiod},
+           given={El\bibnamedelima Mahdi},
+           giveni={E\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f596d4c40c9f4d347099074a2f6ea379}
+      \strng{fullhash}{f596d4c40c9f4d347099074a2f6ea379}
+      \strng{bibnamehash}{f596d4c40c9f4d347099074a2f6ea379}
+      \strng{authorbibnamehash}{f596d4c40c9f4d347099074a2f6ea379}
+      \strng{authornamehash}{f596d4c40c9f4d347099074a2f6ea379}
+      \strng{authorfullhash}{f596d4c40c9f4d347099074a2f6ea379}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Capstone Design Report}
+      \field{title}{Optimizing problem for university scheduling: Mathematical Model and Solution Approach}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://cdn.aui.ma/sse-capstone-repository/pdf/spring-2025/elmahdiouassou97271_4946_3934814_Optimizing%20Problem%20for%20University%20Scheduling%20Mathematical%20Model%20and%20Solution%20Approach.pdf
+      \endverb
+      \verb{url}
+      \verb https://cdn.aui.ma/sse-capstone-repository/pdf/spring-2025/elmahdiouassou97271_4946_3934814_Optimizing%20Problem%20for%20University%20Scheduling%20Mathematical%20Model%20and%20Solution%20Approach.pdf
+      \endverb
+    \endentry
+    \entry{RamosMiguel2025}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=73a42a033f5c114b1ad7d8e8bea52968}{%
+           family={Ramos-Miguel},
+           familyi={R\bibinithyphendelim M\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Dinkum Publishers}%
+      }
+      \strng{namehash}{73a42a033f5c114b1ad7d8e8bea52968}
+      \strng{fullhash}{73a42a033f5c114b1ad7d8e8bea52968}
+      \strng{bibnamehash}{73a42a033f5c114b1ad7d8e8bea52968}
+      \strng{authorbibnamehash}{73a42a033f5c114b1ad7d8e8bea52968}
+      \strng{authornamehash}{73a42a033f5c114b1ad7d8e8bea52968}
+      \strng{authorfullhash}{73a42a033f5c114b1ad7d8e8bea52968}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Class timetable scheduling of Bachelor of Secondary Education-Mathematics courses using graph coloring approach}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://www.dinkumpublishers.com/djsi/d-0367/
+      \endverb
+      \verb{url}
+      \verb https://www.dinkumpublishers.com/djsi/d-0367/
+      \endverb
+    \endentry
+    \entry{Rashidi2015}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=a8201335f4b5c27ed0addae7c9c22e8c}{%
+           family={Rashidi\bibnamedelima Komijan},
+           familyi={R\bibinitperiod\bibinitdelim K\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9bff0ebc2f6d08c6fb5f44373b4abe24}{%
+           family={Nouri\bibnamedelima Koupaei},
+           familyi={N\bibinitperiod\bibinitdelim K\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3aba3e6719bc14a85cad22838e83eade}
+      \strng{fullhash}{3aba3e6719bc14a85cad22838e83eade}
+      \strng{bibnamehash}{3aba3e6719bc14a85cad22838e83eade}
+      \strng{authorbibnamehash}{3aba3e6719bc14a85cad22838e83eade}
+      \strng{authornamehash}{3aba3e6719bc14a85cad22838e83eade}
+      \strng{authorfullhash}{3aba3e6719bc14a85cad22838e83eade}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Technical Research and Applications}
+      \field{title}{A mathematical model for university course scheduling: A case study}
+      \field{year}{2015}
+      \field{pages}{20\bibrangedash 25}
+      \range{pages}{6}
+      \verb{urlraw}
+      \verb https://www.ijtra.com/special-issue-view.php-paper-a-mathematical-model-for-university-course-scheduling-a-case-study.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.ijtra.com/special-issue-view.php-paper-a-mathematical-model-for-university-course-scheduling-a-case-study.pdf
+      \endverb
+    \endentry
+    \entry{Shi1997}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=e688379f76da1851adef5bbe4cbfc25b}{%
+           family={Shi},
+           familyi={S\bibinitperiod},
+           given={Yong},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3e037fbb884517c73bc6c9360b705395}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Heeseok},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e44baa4f753ddb8510e7305a3fc2a7b2}
+      \strng{fullhash}{e44baa4f753ddb8510e7305a3fc2a7b2}
+      \strng{bibnamehash}{e44baa4f753ddb8510e7305a3fc2a7b2}
+      \strng{authorbibnamehash}{e44baa4f753ddb8510e7305a3fc2a7b2}
+      \strng{authornamehash}{e44baa4f753ddb8510e7305a3fc2a7b2}
+      \strng{authorfullhash}{e44baa4f753ddb8510e7305a3fc2a7b2}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0305-0548}
+      \field{journaltitle}{Computers and Operations Research}
+      \field{number}{3}
+      \field{title}{A binary integer linear program with multi-criteria and multi-constraint levels}
+      \field{volume}{24}
+      \field{year}{1997}
+      \field{pages}{259\bibrangedash 273}
+      \range{pages}{15}
+      \verb{doi}
+      \verb https://doi.org/10.1016/S0305-0548(96)00015-9
+      \endverb
+    \endentry
+    \entry{Sunanto2022}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=483108eb39cf2cfee1e69be1cd5ac2ce}{%
+           family={Sunanto},
+           familyi={S\bibinitperiod},
+           given={U.\bibnamedelimi A.\bibnamedelimi M.},
+           giveni={U\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a6bf4a079527347efcb52431524675bf}{%
+           family={Napitupulu},
+           familyi={N\bibinitperiod},
+           given={H.},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=29bd54b3afac694d8958fde613e99c77}{%
+           family={Carnia},
+           familyi={C\bibinitperiod},
+           given={E.},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a7f6142fd14b323a783a618e7feb25b2}{%
+           family={Supriatna},
+           familyi={S\bibinitperiod},
+           given={A.\bibnamedelimi K.},
+           giveni={A\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8ca39c3cb606687d8117251c0c11f04b}
+      \strng{fullhash}{4eea4a8dc56e903e5112f712b78eed9b}
+      \strng{bibnamehash}{4eea4a8dc56e903e5112f712b78eed9b}
+      \strng{authorbibnamehash}{4eea4a8dc56e903e5112f712b78eed9b}
+      \strng{authornamehash}{8ca39c3cb606687d8117251c0c11f04b}
+      \strng{authorfullhash}{4eea4a8dc56e903e5112f712b78eed9b}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Mathematics Trends and Technology}
+      \field{number}{1}
+      \field{title}{Course scheduling of undergraduate study program of mathematics Universitas Padjadjaran case using graph coloring with modified algorithm}
+      \field{volume}{68}
+      \field{year}{2022}
+      \field{pages}{61\bibrangedash 69}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.14445/22315373/ijmtt-v68i1p507
+      \endverb
+    \endentry
+    \entry{Yalal2024}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=716ebc7cb70cb57e6d82c5981c73edbe}{%
+           family={Yalal},
+           familyi={Y\bibinitperiod},
+           given={A.\bibnamedelimi N.},
+           giveni={A\bibinitperiod\bibinitdelim N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=969dce81a97302e3f255708134db0f2e}{%
+           family={Vangeri},
+           familyi={V\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{2e611ceb2695d28d2e73308a1d7b53e6}
+      \strng{fullhash}{2e611ceb2695d28d2e73308a1d7b53e6}
+      \strng{bibnamehash}{2e611ceb2695d28d2e73308a1d7b53e6}
+      \strng{authorbibnamehash}{2e611ceb2695d28d2e73308a1d7b53e6}
+      \strng{authornamehash}{2e611ceb2695d28d2e73308a1d7b53e6}
+      \strng{authorfullhash}{2e611ceb2695d28d2e73308a1d7b53e6}
+      \field{sortinit}{Y}
+      \field{sortinithash}{fd67ad5a9ef0f7456bdd9aab10fe1495}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Computer Integrated Manufacturing Systems}
+      \field{number}{7}
+      \field{title}{Modern developments in graph theory for computer technologies}
+      \field{volume}{30}
+      \field{year}{2024}
+      \field{pages}{47\bibrangedash 56}
+      \range{pages}{10}
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global}
+    \entry{Biswas2023}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=825a83ce02c225a3dc332f391381e3c1}{%
+           family={Biswas},
+           familyi={B\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cfcf28815c2bec834d94202e38ab78dc}{%
+           family={Nusrat},
+           familyi={N\bibinitperiod},
+           given={S.\bibnamedelimi A.},
+           giveni={S\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ddbfb84818d66f456c7898aebad5e6ae}{%
+           family={Sharmin},
+           familyi={S\bibinitperiod},
+           given={N.},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7f4d4de3640c56f6bb20fb1e0f2782f1}{%
+           family={Rahman},
+           familyi={R\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{83006d09749aa5a952f3c4e084399f59}
+      \strng{fullhash}{67fe79065e8a73a0cb0519fb2b21da1d}
+      \strng{bibnamehash}{67fe79065e8a73a0cb0519fb2b21da1d}
+      \strng{authorbibnamehash}{67fe79065e8a73a0cb0519fb2b21da1d}
+      \strng{authornamehash}{83006d09749aa5a952f3c4e084399f59}
+      \strng{authorfullhash}{67fe79065e8a73a0cb0519fb2b21da1d}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Intelligent Systems and Applications}
+      \field{number}{3}
+      \field{title}{Graph coloring in university timetable scheduling}
+      \field{volume}{15}
+      \field{year}{2023}
+      \field{pages}{16\bibrangedash 32}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.5815/ijisa.2023.03.02
+      \endverb
+    \endentry
+    \entry{JensenToft1994}{book}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=22f27a69e50ed7efe31a820c5cd99a66}{%
+           family={Jensen},
+           familyi={J\bibinitperiod},
+           given={Tommy\bibnamedelima R.},
+           giveni={T\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fb6866b45c77ec5f5f381b62aebe01ba}{%
+           family={Toft},
+           familyi={T\bibinitperiod},
+           given={Bjarne},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Wiley}%
+      }
+      \strng{namehash}{f393b890c8996bb4c0112dc2a54f15b7}
+      \strng{fullhash}{f393b890c8996bb4c0112dc2a54f15b7}
+      \strng{bibnamehash}{f393b890c8996bb4c0112dc2a54f15b7}
+      \strng{authorbibnamehash}{f393b890c8996bb4c0112dc2a54f15b7}
+      \strng{authornamehash}{f393b890c8996bb4c0112dc2a54f15b7}
+      \strng{authorfullhash}{f393b890c8996bb4c0112dc2a54f15b7}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Graph Coloring Problems}
+      \field{year}{1994}
+      \verb{doi}
+      \verb 10.1002/9781118032497
+      \endverb
+    \endentry
+    \entry{KehSarmiento2024}{misc}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=eda5ac7825eeb984be1a75b4682e5a07}{%
+           family={Keh},
+           familyi={K\bibinitperiod},
+           given={A.\bibnamedelimi M.},
+           giveni={A\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d51a8a87cd6dc8a41becd7c63f3384eb}{%
+           family={Sarmiento},
+           familyi={S\bibinitperiod},
+           given={J.\bibnamedelimi R.},
+           giveni={J\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{23fdf259e98029f1c110f3366996f578}
+      \strng{fullhash}{23fdf259e98029f1c110f3366996f578}
+      \strng{bibnamehash}{23fdf259e98029f1c110f3366996f578}
+      \strng{authorbibnamehash}{23fdf259e98029f1c110f3366996f578}
+      \strng{authornamehash}{23fdf259e98029f1c110f3366996f578}
+      \strng{authorfullhash}{23fdf259e98029f1c110f3366996f578}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Automated class scheduling system for Aemilianum College Inc.}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://www.globalscienticjournal.com/researchpaper/AUTOMATED_CLASS_SCHEDULING_SYSTEM_FOR_AEMILIANUM_COLLEGE_INC_.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.globalscienticjournal.com/researchpaper/AUTOMATED_CLASS_SCHEDULING_SYSTEM_FOR_AEMILIANUM_COLLEGE_INC_.pdf
+      \endverb
+    \endentry
+    \entry{Kobourov2017}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=94f60f08e1c4d544d6ce3b9e40e1b9ce}{%
+           family={Kobourov},
+           familyi={K\bibinitperiod},
+           given={Stephen\bibnamedelima G.},
+           giveni={S\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dcc481e5f0f93decdb2d900f09ee1ae0}{%
+           family={Liotta},
+           familyi={L\bibinitperiod},
+           given={Giacomo},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7d280fb38c0e2fc3e75172ed46494417}{%
+           family={Montecchiani},
+           familyi={M\bibinitperiod},
+           given={Fabrizio},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{66e5ee210fb90213473dcd7f940e5131}
+      \strng{fullhash}{16f558c1e59bbb9a3dc228c0590f988e}
+      \strng{bibnamehash}{16f558c1e59bbb9a3dc228c0590f988e}
+      \strng{authorbibnamehash}{16f558c1e59bbb9a3dc228c0590f988e}
+      \strng{authornamehash}{66e5ee210fb90213473dcd7f940e5131}
+      \strng{authorfullhash}{16f558c1e59bbb9a3dc228c0590f988e}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Computer Science Review}
+      \field{title}{An annotated bibliography on 1-planarity}
+      \field{volume}{25}
+      \field{year}{2017}
+      \field{pages}{49\bibrangedash 67}
+      \range{pages}{19}
+      \verb{doi}
+      \verb 10.1016/j.cosrev.2017.06.002
+      \endverb
+    \endentry
+    \entry{Malviya2024}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=f7287f1c8478eda7b5556faad0dbad5f}{%
+           family={Malviya},
+           familyi={M\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c97e20d46f11401da75be581494fe149}{%
+           family={Agrawal},
+           familyi={A\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a545bd13ef1e9c1672bfb284155fc1ad}{%
+           family={Kumar},
+           familyi={K\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6f2c17b200925907e2c1dbf977fee90e}
+      \strng{fullhash}{3b47b7206696c62a47df6f7a113608e6}
+      \strng{bibnamehash}{3b47b7206696c62a47df6f7a113608e6}
+      \strng{authorbibnamehash}{3b47b7206696c62a47df6f7a113608e6}
+      \strng{authornamehash}{6f2c17b200925907e2c1dbf977fee90e}
+      \strng{authorfullhash}{3b47b7206696c62a47df6f7a113608e6}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{ShodhKosh Journal of Visual and Performing Arts}
+      \field{number}{3}
+      \field{title}{Graph coloring algorithm for course timetable scheduling problem}
+      \field{volume}{5}
+      \field{year}{2024}
+      \verb{doi}
+      \verb 10.29121/shodhkosh.v5.i3.2024.2182
+      \endverb
+    \endentry
+    \entry{Mandal2020}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=46ebf020f4b4a36519bd3e5703f7becc}{%
+           family={Mandal},
+           familyi={M\bibinitperiod},
+           given={A.\bibnamedelimi K.},
+           giveni={A\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=09f1ac535ef71ecba65cc5a92fe778c3}{%
+           family={Kahar},
+           familyi={K\bibinitperiod},
+           given={M.\bibnamedelimi N.\bibnamedelimi M.},
+           giveni={M\bibinitperiod\bibinitdelim N\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=03cc328a74f2098436639f77227db79a}{%
+           family={Kendall},
+           familyi={K\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{35fb3dc39d185e099c8df8e500d24290}
+      \strng{fullhash}{7fd76e84fd7abf05fa0075a052664492}
+      \strng{bibnamehash}{7fd76e84fd7abf05fa0075a052664492}
+      \strng{authorbibnamehash}{7fd76e84fd7abf05fa0075a052664492}
+      \strng{authornamehash}{35fb3dc39d185e099c8df8e500d24290}
+      \strng{authorfullhash}{7fd76e84fd7abf05fa0075a052664492}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Computation}
+      \field{number}{2}
+      \field{title}{Addressing examination timetabling problem using a partial exams approach in constructive and improvement}
+      \field{volume}{8}
+      \field{year}{2020}
+      \field{pages}{46}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/computation8020046
+      \endverb
+    \endentry
+    \entry{Moghimi2025}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=3610452a3a2961f3e3e807c8e1eba2ad}{%
+           family={Moghimi},
+           familyi={M\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3610452a3a2961f3e3e807c8e1eba2ad}
+      \strng{fullhash}{3610452a3a2961f3e3e807c8e1eba2ad}
+      \strng{bibnamehash}{3610452a3a2961f3e3e807c8e1eba2ad}
+      \strng{authorbibnamehash}{3610452a3a2961f3e3e807c8e1eba2ad}
+      \strng{authornamehash}{3610452a3a2961f3e3e807c8e1eba2ad}
+      \strng{authorfullhash}{3610452a3a2961f3e3e807c8e1eba2ad}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Information Systems Engineering \& Management}
+      \field{number}{39s}
+      \field{title}{Designing an optimal scheduling framework for balancing lecturer workload and student timetables in large academic institutions: A case study of Ankara Medipol University, Türkiye}
+      \field{volume}{10}
+      \field{year}{2025}
+      \field{pages}{469\bibrangedash 496}
+      \range{pages}{28}
+      \verb{doi}
+      \verb 10.52783/jisem.v10i39s.7188
+      \endverb
+    \endentry
+    \entry{Ouassou2025}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=f596d4c40c9f4d347099074a2f6ea379}{%
+           family={Ouassou},
+           familyi={O\bibinitperiod},
+           given={El\bibnamedelima Mahdi},
+           giveni={E\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f596d4c40c9f4d347099074a2f6ea379}
+      \strng{fullhash}{f596d4c40c9f4d347099074a2f6ea379}
+      \strng{bibnamehash}{f596d4c40c9f4d347099074a2f6ea379}
+      \strng{authorbibnamehash}{f596d4c40c9f4d347099074a2f6ea379}
+      \strng{authornamehash}{f596d4c40c9f4d347099074a2f6ea379}
+      \strng{authorfullhash}{f596d4c40c9f4d347099074a2f6ea379}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Capstone Design Report}
+      \field{title}{Optimizing problem for university scheduling: Mathematical Model and Solution Approach}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://cdn.aui.ma/sse-capstone-repository/pdf/spring-2025/elmahdiouassou97271_4946_3934814_Optimizing%20Problem%20for%20University%20Scheduling%20Mathematical%20Model%20and%20Solution%20Approach.pdf
+      \endverb
+      \verb{url}
+      \verb https://cdn.aui.ma/sse-capstone-repository/pdf/spring-2025/elmahdiouassou97271_4946_3934814_Optimizing%20Problem%20for%20University%20Scheduling%20Mathematical%20Model%20and%20Solution%20Approach.pdf
+      \endverb
+    \endentry
+    \entry{RamosMiguel2025}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=73a42a033f5c114b1ad7d8e8bea52968}{%
+           family={Ramos-Miguel},
+           familyi={R\bibinithyphendelim M\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Dinkum Publishers}%
+      }
+      \strng{namehash}{73a42a033f5c114b1ad7d8e8bea52968}
+      \strng{fullhash}{73a42a033f5c114b1ad7d8e8bea52968}
+      \strng{bibnamehash}{73a42a033f5c114b1ad7d8e8bea52968}
+      \strng{authorbibnamehash}{73a42a033f5c114b1ad7d8e8bea52968}
+      \strng{authornamehash}{73a42a033f5c114b1ad7d8e8bea52968}
+      \strng{authorfullhash}{73a42a033f5c114b1ad7d8e8bea52968}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Class timetable scheduling of Bachelor of Secondary Education-Mathematics courses using graph coloring approach}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://www.dinkumpublishers.com/djsi/d-0367/
+      \endverb
+      \verb{url}
+      \verb https://www.dinkumpublishers.com/djsi/d-0367/
+      \endverb
+    \endentry
+    \entry{Rashidi2015}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=a8201335f4b5c27ed0addae7c9c22e8c}{%
+           family={Rashidi\bibnamedelima Komijan},
+           familyi={R\bibinitperiod\bibinitdelim K\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9bff0ebc2f6d08c6fb5f44373b4abe24}{%
+           family={Nouri\bibnamedelima Koupaei},
+           familyi={N\bibinitperiod\bibinitdelim K\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3aba3e6719bc14a85cad22838e83eade}
+      \strng{fullhash}{3aba3e6719bc14a85cad22838e83eade}
+      \strng{bibnamehash}{3aba3e6719bc14a85cad22838e83eade}
+      \strng{authorbibnamehash}{3aba3e6719bc14a85cad22838e83eade}
+      \strng{authornamehash}{3aba3e6719bc14a85cad22838e83eade}
+      \strng{authorfullhash}{3aba3e6719bc14a85cad22838e83eade}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Technical Research and Applications}
+      \field{title}{A mathematical model for university course scheduling: A case study}
+      \field{year}{2015}
+      \field{pages}{20\bibrangedash 25}
+      \range{pages}{6}
+      \verb{urlraw}
+      \verb https://www.ijtra.com/special-issue-view.php-paper-a-mathematical-model-for-university-course-scheduling-a-case-study.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.ijtra.com/special-issue-view.php-paper-a-mathematical-model-for-university-course-scheduling-a-case-study.pdf
+      \endverb
+    \endentry
+    \entry{Shi1997}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=e688379f76da1851adef5bbe4cbfc25b}{%
+           family={Shi},
+           familyi={S\bibinitperiod},
+           given={Yong},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3e037fbb884517c73bc6c9360b705395}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Heeseok},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e44baa4f753ddb8510e7305a3fc2a7b2}
+      \strng{fullhash}{e44baa4f753ddb8510e7305a3fc2a7b2}
+      \strng{bibnamehash}{e44baa4f753ddb8510e7305a3fc2a7b2}
+      \strng{authorbibnamehash}{e44baa4f753ddb8510e7305a3fc2a7b2}
+      \strng{authornamehash}{e44baa4f753ddb8510e7305a3fc2a7b2}
+      \strng{authorfullhash}{e44baa4f753ddb8510e7305a3fc2a7b2}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0305-0548}
+      \field{journaltitle}{Computers and Operations Research}
+      \field{number}{3}
+      \field{title}{A binary integer linear program with multi-criteria and multi-constraint levels}
+      \field{volume}{24}
+      \field{year}{1997}
+      \field{pages}{259\bibrangedash 273}
+      \range{pages}{15}
+      \verb{doi}
+      \verb https://doi.org/10.1016/S0305-0548(96)00015-9
+      \endverb
+    \endentry
+    \entry{Sunanto2022}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=483108eb39cf2cfee1e69be1cd5ac2ce}{%
+           family={Sunanto},
+           familyi={S\bibinitperiod},
+           given={U.\bibnamedelimi A.\bibnamedelimi M.},
+           giveni={U\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a6bf4a079527347efcb52431524675bf}{%
+           family={Napitupulu},
+           familyi={N\bibinitperiod},
+           given={H.},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=29bd54b3afac694d8958fde613e99c77}{%
+           family={Carnia},
+           familyi={C\bibinitperiod},
+           given={E.},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a7f6142fd14b323a783a618e7feb25b2}{%
+           family={Supriatna},
+           familyi={S\bibinitperiod},
+           given={A.\bibnamedelimi K.},
+           giveni={A\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8ca39c3cb606687d8117251c0c11f04b}
+      \strng{fullhash}{4eea4a8dc56e903e5112f712b78eed9b}
+      \strng{bibnamehash}{4eea4a8dc56e903e5112f712b78eed9b}
+      \strng{authorbibnamehash}{4eea4a8dc56e903e5112f712b78eed9b}
+      \strng{authornamehash}{8ca39c3cb606687d8117251c0c11f04b}
+      \strng{authorfullhash}{4eea4a8dc56e903e5112f712b78eed9b}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Mathematics Trends and Technology}
+      \field{number}{1}
+      \field{title}{Course scheduling of undergraduate study program of mathematics Universitas Padjadjaran case using graph coloring with modified algorithm}
+      \field{volume}{68}
+      \field{year}{2022}
+      \field{pages}{61\bibrangedash 69}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.14445/22315373/ijmtt-v68i1p507
+      \endverb
+    \endentry
+    \entry{Yalal2024}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=716ebc7cb70cb57e6d82c5981c73edbe}{%
+           family={Yalal},
+           familyi={Y\bibinitperiod},
+           given={A.\bibnamedelimi N.},
+           giveni={A\bibinitperiod\bibinitdelim N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=969dce81a97302e3f255708134db0f2e}{%
+           family={Vangeri},
+           familyi={V\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{2e611ceb2695d28d2e73308a1d7b53e6}
+      \strng{fullhash}{2e611ceb2695d28d2e73308a1d7b53e6}
+      \strng{bibnamehash}{2e611ceb2695d28d2e73308a1d7b53e6}
+      \strng{authorbibnamehash}{2e611ceb2695d28d2e73308a1d7b53e6}
+      \strng{authornamehash}{2e611ceb2695d28d2e73308a1d7b53e6}
+      \strng{authorfullhash}{2e611ceb2695d28d2e73308a1d7b53e6}
+      \field{sortinit}{Y}
+      \field{sortinithash}{fd67ad5a9ef0f7456bdd9aab10fe1495}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Computer Integrated Manufacturing Systems}
+      \field{number}{7}
+      \field{title}{Modern developments in graph theory for computer technologies}
+      \field{volume}{30}
+      \field{year}{2024}
+      \field{pages}{47\bibrangedash 56}
+      \range{pages}{10}
+    \endentry
+  \enddatalist
+  \missing{Liu2022}
+\endrefsection
+\endinput
+
