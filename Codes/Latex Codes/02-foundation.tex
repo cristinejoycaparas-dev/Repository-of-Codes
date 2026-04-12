@@ -1,0 +1,74 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% GRAPH-THEORETIC FOUNDATIONS OF THE MODEL                        %%
+%% This section presents the essential mathematical concepts,      %% 
+%% definitions, and principles that will be used in the study.     %%
+%% This section explains the graph-theoretic ideas in clear terms, %%
+%% establishes notation, and cites authoritative sources where     %%
+%% appropriate. Its purpose is to ensure that readers share a      %%
+%% common mathematical understanding before the model and          %%
+%% algorithms are introduced.                                      %%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Preliminaries}
+	This section briefly describes relevant theories, definitions, and mathematical concepts that can be used to formulate a scheduling and room assignment problem as an optimization problem. Then, graph theory and mathematical optimization techniques are used to represent scheduled classes, time slots, and rooms using the respective discrete mathematical representations.
+
+\subsection{Graph Theory}
+
+Graph theory is a branch of mathematics which examines connections among objects. It originally appeared in the 18th century when \cite{Malviya2024} discussed the famous Königsberg Bridge Problem, which is considered the birthplace of graph theory.
+
+A graph $G = (V, E)$ is a mathematical structure consisting of a finite set of vertices $V$, sometimes called nodes or points, and a set of edges $E$, also called lines or arcs, between the vertices. Graphs are used in graph theory to model many types of real or abstract structures of discrete, or distinct items.
+
+In this study:
+\begin{itemize}
+	\item Vertices represent classes, each uniquely identified as the section, subject, instructor.
+	\item Edges represent conflicts that exist between classes, such as sharing the same instructor, overlapping student enrollment, or administrative constraints.
+\end{itemize}
+
+\subsection{Graph Coloring and Chromatic Number}
+
+Graph coloring is the process of assigning colors to the vertices of a graph such that no two adjacent vertices have the same color. In other words, it is the process of finding a proper vertex coloring of a graph $G = (V, E)$, where for each vertex $v \in V$, a color $c(v) \in \{1, \dots, k\}$ is assigned such that for every edge $\{u,v\} \in E$, $c(u) \neq c(v)$.
+
+\[
+f: V \rightarrow \mathbb{N}
+\quad \text{such that for every edge } (u,v) \in E,\; f(u) \neq f(v).
+\]
+
+The minimum number of colors needed to color a graph such that no two adjacent vertices have the same color is known as the chromatic number $\chi(G)$ of a graph $G$. Minimizing the number of colors needed is a classical problem in combinatorial optimization which, for any graph, becomes a hard problem \parencite{JensenToft1994}.
+
+\subsection{Conflict Graph for Time Assignment}
+
+The conflict graph $G_C = (V_C, E_C)$ is developed where each vertex corresponds to a class, and for any two classes $c_1, c_2 \in V_C$, there is an edge connecting the corresponding vertices if the two classes cannot be scheduled at the same time. These conflicts usually occur due to shared instructors, overlapping sets of students, and administrative rules governing scheduled offerings. This model captures scheduling constraints using the concept of adjacency in a graph \parencite{Biswas2023}.
+
+Formally, let the set of classes be denoted by:
+\[
+C = \{c_1, c_2, \dots, c_n\}.
+\]
+
+Then:
+\begin{itemize}
+	\item $V_C = C$, where each vertex corresponds to a class.
+	\item An edge $(c_i, c_j) \in E_C$ exists if classes $c_i$ and $c_j$ cannot be assigned to the same time slot.
+\end{itemize}
+
+A graph coloring is an assignment of colors to vertices of a graph such that no two adjacent vertices share the same color. Each color represents a time slot, and the minimum number of colors required to color a conflict graph corresponds to the minimum number of time slots needed to schedule all classes. This method of scheduling, known as graph coloring, is widely used in university timetabling \cite{RamosMiguel2025}.
+
+The conflict graph is a common model in academic scheduling to handle incompatibilities between courses. Many scheduling problems can be transformed into a coloring problem of a conflict graph, where the goal is to assign different colors to incompatible classes, meaning these are scheduled in different time slots. The task of finding an optimal coloring, which optimizes the use of time slots, is also referred to as scheduling optimization.
+
+\subsection{Bipartite Graphs and Matching for Room Assignment}
+
+A bipartite graph is an ordered pair $G = (V, E)$ consisting of a set of vertices $V$, partitioned into two disjoint subsets $U$ and $W$, and a set of edges $E$, such that every edge connects a vertex in $U$ to a vertex in $W$.
+
+A matching in a graph is a set of edges such that no two are incident to the same vertex. A maximum or optimal matching is a matching which has the largest possible number of edges. A perfect matching is a set of disjoint edges, where every vertex in one set is matched with a vertex in the opposite set \parencite{Mandal2020}.
+
+For each time slot $t$, a bipartite graph is defined as:
+\[
+G_R^{(t)} = (U_t, W_t, E_R^{(t)})
+\]
+
+where:
+\begin{itemize}
+	\item $U_t$ = classes scheduled at time $t$
+	\item $W_t$ = available rooms
+	\item $E_R^{(t)}$ = edges connecting compatible class-room pairs
+\end{itemize}
+
+A maximum matching between the classes and rooms is satisfied such that the capacity and room types are not exceeded.

@@ -1,0 +1,25 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% SUMMARY AND CONCLUSION                                          %%
+%% synthesizes the key findings of the study and states the overall%% 
+%% conclusions drawn from the analysis. It briefly revisits the    %%
+%% objectives and explains how they were addressed by the results. %%
+%% This section highlights the main insights and implications of   %%
+%% the work without introducing new data or methods. It may also   %%
+%% suggest possible extensions or areas for further study.         %%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Summary and Conclusion}
+	\subsection{Summary of Findings}
+This paper was able to show that a mathematical model, based on graph-theory, which uses conflict graph coloring and bipartite matching, is an effective and efficient way of solving the problem of class scheduling and room assignment in the BS Mathematics -Applied Statistics program in Federizo Hall. The model converted a complicated combinatorial problem into a structured optimization model that is solvable by the DSATUR algorithm and a round-robin room assignment, by modeling the classes as vertices and conflicts as edges.
+
+The implementation yielded a conflict-free timetable of all 82 classes based on 12 different time slots, which were computed based on the chromatic number of the conflict graph. The resulting schedule met all hard constraints: no instructor was scheduled to teach two classes at the same time, no section had two courses with overlapping requirements, and no room was ever scheduled two times at the same time slot. The degree distribution was skewed to the right and the graph density of 20.57% pointed to the high level of scheduling pressure that core courses generated, effectively defining the minimum number of time slots that were required.
+
+Nonetheless, the research had a number of limitations as well. The greediness of the DSATUR algorithm does not necessarily imply the global minimum chromatic number, so further optimization is possible. The disproportionality of the classes in the time slot, in that there are two to nine classes per time slot, also represents the absence of load balancing, which can prompt students to use the academic day ineffectively. Also, the round-robin room assignment technique fails to take into account the room capacity, specialized equipment or preferences of instructors, which may undermine practical viability. The model also presumes the input conditions to be static and only partially deals with conflicts at the student level and omits soft constraints like time preferences.
+
+Computationally, the model was very efficient at the department level taking less than one second to run with insignificant memory usage. Its simplicity to implement and adaptability give it an ability to be used in other departments and buildings with slight changes.
+
+The model provides a low-cost alternative, reproducible to the traditional manual scheduling, which is time consuming and prone to errors. The model prevents instructor double-booking and, therefore, contributes to faculty well-being and decreases the burnout risk. It also maximizes the utilization of shared facilities in Federizo Hall by considering the room compatibility constraints, and minimizes the scheduling conflicts by students by making sure that no classes in the same section conflict.
+
+
+\subsection{Conclusions}
+To sum up, the graph-theoretic methodology that is introduced in the given paper is not a purely theoretical exercise but an effective means of solving a very real and reoccurring problem within university administration. This model can be used as a decision support system to the College of Science, and a scalable institution-wide scheduling model at Bulacan State University and elsewhere with small additions, such as room capacity constraints, load balancing, and soft constraints. The future research should aim at incorporating student enrollment data, application of maximum bipartite matching algorithms, and testing the system on several departments to ensure generalizability and effectiveness in the long run.
+

@@ -1,0 +1,45 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% RESULTS AND DISCUSSION                                          %%
+%% It presents the outcomes obtained from applying the graph-      %%
+%% theoretic methods and explains their meaning. Each result should%%
+%% be interpreted both mathematically (what it shows within the    %%
+%% graph model) and contextually (what it implies for the real-life%% 
+%% system or problem). This section directly answers the stated    %%
+%% pronblems/objectives and connects the analysis to meaningful    %%
+%% conclusions.                                                    %%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Analysis and Discussion}
+The graph-theoretic mathematical model was implemented to produce a conflict-free class schedule to the 82 classes of the BS Mathematics -Applied Statistics program in Federizo Hall. The data confirms the two stage model- conflict graph coloring with the DSATUR algorithm and bipartite matching as the room allocation algorithm- as a useful technique in solving university scheduling problems when resources are limited.
+
+The conflict graph developed in this paper had 82 nodes that showed individual classes and 683 edges that showed scheduling conflicts. The resulting graph density of 20.57% means that about a fifth of all possible pairs of classes cannot be scheduled at the same time. This high density is indicative of the complexity of the Federizo Hall environment wherein a variety of colleges are confined within a space of limited instructional spaces and faculty resources. The distribution of degrees was skewed to the right whereby there were 17 classes that were part of 25 conflicts. These were very restrictive classes (usually core classes that must be taken by several sections) which served as scheduling bottlenecks and essentially defined the minimum number of time slots that needed to be taken.
+
+The DSATUR algorithm gave a chromatic number of 12, i.e., 12 time slots are necessary and sufficient to fit in all 82 classes without conflict. This outcome is as predicted by theory, since core courses create many conflicts and hence define the bottom of the chromatic number. Classes were distributed in an uneven manner as Slot 1 and Slot 2 each had nine classes, Slot 11 had 5 classes and Slot 12 had two classes only. This distortion is not due to a lack of model but is a result of the overall optimization goal of the DSATUR algorithm, which is to resolve conflicts, and which does not consider secondary goals like load balancing. The algorithm is concerned with the assignment of colors (time slots) that maximize the number of adjacency constraints that are satisfied, and tolerates underutilization of some time slots as a by-product of coming up with a conflict-free schedule.
+
+Bipartite matching phase assigned classes in 11 rooms in Federizo Hall. The laboratory room FH205 had the largest amount of assignments (15 classes), then FH206 (14 classes), and FH201B (13 classes). More assignments were given to special rooms, such as AVR A (10 classes) and CS-AR (7 classes), indicating the room compatibility constraints inherent in the model. Special rooms were limited to courses that were demanding special equipment or set-ups and general purpose classrooms were used to serve a wider variety of courses. This trend shows that the model takes into account room-specific limitations instead of merely maximising the use without considering the appropriateness.
+
+The entire timetable provided in the Appendix ascertains that all hard constraints were met. In particular: (a) there were no two classes with the same instructor in the same time slot; (b) there were no conflicting course requirements assigned at the same time slot; (c) there were no double-booked rooms. The fact that the graph-theoretic model reduction of the scheduling problem into a vertex coloring and bipartite matching model has a successful validation indicates that all of the critical real-world constraints are maintained, and the graph-theoretic model reduction can be effectively solved by computational means.
+
+\subsection{Limitations}
+Although the suggested model was effective in creating a viable schedule, it needs to be critically analyzed in terms of its limitations and computation efficiency in order to be appropriately interpreted and improved in the future.
+
+There are a number of constraints related to the model that influence the generalizability and optimality of the model. First, the DSATUR algorithm uses a greedy heuristic which finds locally optimal decisions at each step. In spite of the fact that this method is effective to create a valid coloring, it is not a guarantee of the globally minimum chromatic number. The chromatic number of 12 obtained might not be the theoretical optimum, and any other algorithm or exhaustive search algorithm might find 11 time slots of a single conflict graph.
+
+Second, this model is more concerned with conflict resolution than with the fair allocation of classes among time slots. Table 1 shows that in Slot 12, there were only two classes whereas in Slot 1 there were 9 classes and hence the academic day was not utilized well. This lack of balance can be a cause of student and faculty discontent with some timeslots being over-used and others being under-used.
+
+Third, the room assignment approach uses deterministic round-robin assignment instead of a matching algorithm that is based on optimization. This method fails to take into account room capacity, specialized equipment, accessibility needs and instructor preferences. As a result, a 50-student class might theoretically be placed in a 30-seat room, had that round-robin order happened to assign it that room, which shows a large disjuncture between the functionality as modeled and what is possible in practice.
+
+Fourth, the model presupposes the stasis of the input conditions, such as instructor availability, room inventories, and classroom enrollments remain constant. It fails to support dynamic changes like closure of rooms last minute, illness of instructor or add/drop of students without entire re-execution.
+
+Fifth, the model only partially tackles the conflicts between student cohorts. Although it helps to avoid a case of a student booking the same instructor and the same section identifier, it is not exhaustive considering that a student might have two courses with different section identifiers that coincide with each other. A stronger strategy would involve the enrollment of students so as to determine all possible conflicts at the student level.
+
+Lastly, this model only uses hard constraints (must not violate) and does not use soft constraints like instructor time preferences (e.g., avoid early morning classes), student preferences, or equitable afternoon distribution of classes. A weighted objective formulation would be necessary to incorporate soft constraints, as well as more complex optimization techniques, including integer programming including penalty terms.
+
+\subsection{Efficiency of the Model}
+Computationally, the model is very efficient at department level applications. When run in MATLAB, the DSATUR algorithm coloured 82 vertices in less than a second. The O(n 2) operations involved in the pairwise comparison in conflict detection made the algorithm computationally insignificant with n = 82 resulting in roughly 3321 comparisons. The utilization of memory was also minimal, and the adjacency matrix contained 6,724 (about 52 KB) elements, represented as floating-point numbers in double precision).
+
+Larger applications may have an issue of scalability. Making thousands of comparisons would be computationally expensive to detect O(n2) conflicts in institution-wide scheduling, and iterative algorithm DSATUR would be expensive. The algorithm however would still be possible with optimization algorithms like sparse matrix representation and parallel processor. The model scales well to the desired use case of department-level scheduling with less than 200 classes.
+
+The model is also very easy to implement, that is, no special optimization solver or software is needed. The whole system can be implemented in MATLAB, Python, or R by a skilled programmer in a few days. Moreover, the deterministic tie-breaking version of the DSATUR algorithm (choosing the vertex of maximum degree in the event of saturation degrees being equal) is reproducible given the same input data, thus guaranteeing consistency between implementations.
+
+The other strength of the model is that of flexibility. The construction logic of the adjacency matrix only needs to be changed to add or remove constraints, and thus the model is very flexible to various departments, buildings or institutional needs. This modularity is amenable to incremental refinement and customization without fundamental alterations to the algorithmic core.
+

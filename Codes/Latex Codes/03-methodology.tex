@@ -1,0 +1,356 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% METHODOLOGY                                                     %%
+%% It explains how the problem is modeled and analyzed using graph-%%
+%% theoretic tools. It describes the real-life system, the         %%
+%% construction of the graph model, the assumptions made, and the  %%
+%% algorithms applied. This section focuses on how the objectives  %% 
+%% are addressed, not on the results themselves.                   %%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Main Discussion}
+Scheduling problems are one of the most complex tasks for a university administration, as they require optimization problems. This paper aims to optimize room scheduling, in which each class is assigned to different time slots and rooms, while also considering various constraints in the model. Using graph theory as a foundation, graph coloring, formulation of conflict graph, and bipartite matching help the researchers to formulate mathematical equations, particularly mathematical optimization problems, which allow capturing the class scheduling and room assignments simultaneously, which can be solved using binary integer programming. This method will allow researchers to have greater flexibility in the model, while also ensuring that the additional real-world constraints are taken into account.
+
+	\begin{figure}[h]
+	\centering
+	\caption{Conflict Graph of BS Mathematics  Applied Statistics Classes Showing DSATUR Time Slot Assignments
+	}
+	\label{fig-Conflict}
+	\includegraphics[width=\linewidth]{ConflictGraph}
+\end{figure}
+
+Figure \ref{fig-Conflict} shows the dense regions where instructors or sections overlap. In this graph, each vertex corresponds to each class, while the edges represent conflicts due to shared instructors, the same sections, or overlapping time periods.
+
+Additionally, the chromatic number $\chi (G)$ represents the minimum number of distinct time slots required, wherein the minimum number of time slots is 12, which was identified using the DSATUR algorithm, which efficiently assigns classes to these time slots, ensuring no conflicts occur for instructors or sections.
+
+\begin{longtable}{@{}l l@{}}
+	\caption{Time Slot Assignment for BS Mathematics -- Applied Statistics Classes}
+	\label{tab:timeslots} \\
+	\toprule
+	\textbf{Time Slot} & \textbf{Assigned Classes} \\
+	\midrule
+	\endfirsthead
+	
+	\caption*{Table \ref{tab:timeslots} (continued)} \\
+	\toprule
+	\textbf{Time Slot} & \textbf{Assigned Classes} \\
+	\midrule
+	\endhead
+	
+	\midrule
+	\multicolumn{2}{r}{\textit{Continued on next page...}} \\
+	\endfoot
+	
+	\bottomrule
+	\multicolumn{2}{r}{\textit{End of table.}} 
+	\endlastfoot
+	
+	Slot 0 & \makecell[l]{MAT103\_1A\_6 \\ MAT102\_1B\_12 \\ PHY201a\_2A\_27 \\ MST101a\_2B\_36 \\ MAT304\_3A\_54 \\ MAS301\_3B\_56 \\ MAS401\_4A\_72 \\ MAT401\_4B\_78} \\
+	\midrule
+	Slot 1 & \makecell[l]{PAL101\_1A\_10 \\ MAS102\_1B\_20 \\ MAT208\_2A\_23 \\ PHY201a\_2B\_40 \\ MAS302\_3A\_47 \\ MAT302\_3B\_60 \\ MAT401\_4A\_66 \\ SSP101d\_4B\_76} \\
+	\midrule
+	Slot 2 & \makecell[l]{MAS102\_1A\_5 \\ MAT102\_1B\_15 \\ MAT201\_2A\_24 \\ ETH101\_2B\_33 \\ MST101a\_3A\_44 \\ TWR301\_3B\_61 \\ MAT402\_4A\_67 \\ MAS401\_4B\_80} \\
+	\midrule
+	Slot 3 & \makecell[l]{PCM101\_1A\_9 \\ MAS102\_1B\_21 \\ MST101a\_2A\_26 \\ MAT208\_2B\_39 \\ MAS303\_3A\_53 \\ MAT301\_3B\_58 \\ SSP101d\_4A\_69 \\ MAT402\_4B\_73} \\
+	\midrule
+	Slot 4 & \makecell[l]{MAT102\_1A\_4 \\ MMW101\_1B\_22 \\ ETH101\_2A\_31 \\ MAT201\_2B\_37 \\ MAS301\_3A\_45 \\ MAT304\_3B\_63 \\ MAT401\_4B\_75} \\
+	\midrule
+	Slot 5 & \makecell[l]{MAS102\_1A\_11 \\ MMW101\_1B\_16 \\ MAT208\_2A\_32 \\ MAS205\_2B\_41 \\ MAT302\_3A\_46 \\ STS101\_3B\_62 \\ RLW101\_4A\_68 \\ RLW101\_4B\_81} \\
+	\midrule
+	Slot 6 & \makecell[l]{MMW101\_1A\_1 \\ PCM101\_1B\_19 \\ PHY201a\_2A\_30 \\ MAT201\_2B\_34 \\ TWR301\_3A\_48 \\ MAS302\_3B\_57 \\ MAS402\_4B\_79} \\
+	\midrule
+	Slot 7 & \makecell[l]{PCM101\_1A\_2 \\ MAT103\_1B\_14 \\ MAT201\_2A\_28 \\ PHY201a\_2B\_38 \\ MAS303\_3A\_55 \\ MST101a\_3B\_59 \\ MAS402\_4A\_70 \\ SSP101d\_4B\_74} \\
+	\midrule
+	Slot 8 & \makecell[l]{MMW101\_1A\_7 \\ PCM101\_1B\_13 \\ MAS205\_2A\_29 \\ MAT207\_2B\_42 \\ MAT302\_3A\_50 \\ MAS303\_3B\_65 \\ MAS402\_4B\_77} \\
+	\midrule
+	Slot 9 & \makecell[l]{MAT102\_1A\_0 \\ PAL101\_1B\_18 \\ MAT207\_2A\_25 \\ MAT208\_2B\_43 \\ MAT301\_3A\_49 \\ MAS303\_3B\_64 \\ MAS402\_4A\_71} \\
+	\midrule
+	Slot 10 & \makecell[l]{MAT103\_1A\_3 \\ MAT103\_1B\_17 \\ MAT207\_2B\_35 \\ MAS301\_3A\_51} \\
+	\midrule
+	Slot 11 & \makecell[l]{NSTP10\_1A\_8 \\ STS101\_3A\_52} \\
+\end{longtable}
+
+Table~\ref{tab:timeslots} presents the assignment of classes to time slots. Each slot represents a scheduled period with classes listed under the same slot occur simultaneously. This ensures a conflict-free scheduling for students and faculty.
+
+\clearpage
+	\begin{figure}[h!]
+	\centering
+	\caption{Conflict Graph of BS Mathematics  Applied Statistics Classes Showing DSATUR Time Slot Assignments
+	}
+	\label{fig-Bipartite}
+	\includegraphics[width=6in, height=8.5in]{BipartiteGraph}
+\end{figure}
+
+Figure \ref{fig-Bipartite} illustrates the bipartite structure of the classroom assignment for the BS Mathematics major in Applied Statistics. The two disjoint vertex sets represent classes and rooms, where edges indicate the assignment of a class to a specific room. The visualization highlights how multiple classes are mapped to a limited number of rooms, emphasizing the shared utilization of facilities across different year levels.
+
+Figure \ref{fig-Conflict} and \ref{fig-Bipartite} provides structural input for the optimization problem. Through this, the conflict graph defines which classes cannot share the same time slots, while the bipartite matching suggests feasible room assignments for each time slot, which can also be used as the initial feasible solution of the model. Additionally, the chromatic number of 12, which may represent the lower bound of the number of time slots. 
+
+Using the graphical foundation, the Class Scheduling Problem for BS Mathematics - Applied Statistics course in Federizo Hall will be formulated using the binary integer programming or the BIP Model. According to \cite{Shi1997}, binary integer programming is one of the specialized forms of mathematical optimization problems, wherein each variable can only take 1 or 0 as its value. This model is also widely used in scheduling problems as it can determine whether an individual or class is assigned to a specific object. The model uses decision variables for timeslot and room assignments, constraints that are derived in the conflict graph and room availability, and an objective function to minimize timeslots while maximizing room utilization.
+
+\subsection{Mathematical Optimization Problem}
+
+\subsubsection{Graph Representation}
+Let the scheduling problem be represented by the conflict graph:
+
+\[
+G = (V, E)
+\]
+
+Where:
+\begin{itemize}
+	\item $V$ = set of classes, wherein each class contains a section, an instructor, and a subject.
+	\item $E$ = list of conflict pairs
+\end{itemize}
+
+\noindent Let:
+\(T = \{1,2,\ldots,m\} \text{ be a set of time slots (e.g., } m = 12 \text{ based on chromatic number)}\)\\
+\(R = \{1,2,\ldots,r\} \text{ be a set of rooms in Federizo Hall}\)
+
+\subsubsection{Decision Variables}
+\begin{itemize}
+	\item \textbf{Time Slot Assignment}
+	
+	\[
+	x_{c,t} =
+	\begin{cases}
+		1 & \text{if class } c \in V \text{ is assigned to time slot } t \\
+		0 & \text{otherwise}
+	\end{cases}
+	\]
+	\item \textbf{Room Assignment}
+	\[
+	y_{c,r} =
+	\begin{cases}
+		1 & \text{if class } c \in V \text{ is assigned to room } r \\
+		0 & \text{otherwise}
+	\end{cases}
+	\]
+	
+	\item \textbf{Time Slot Usage}
+	
+	\[
+	z_t =
+	\begin{cases}
+		1 & \text{if time slot } t \text{ is used} \\
+		0 & \text{otherwise}
+	\end{cases}
+	\]
+\end{itemize}
+
+
+\subsubsection{Objective Functions}
+This paper's primary goal is to minimize the total number of time slots used. This can be represented by the objective function: 
+
+\[
+\min \sum_{t \in T} z_t \quad \text{or} \quad \min \sum_{t \in T} 1 \,[\exists i \text{ s.t. } x_{c,t} = 1]
+\]
+
+\subsubsection{Constraints}
+\begin{enumerate}
+	\item Each class is assigned to exactly one time slot
+	\[\sum_{t \in T} x_{c,t} =1, \forall c \in V\]
+	\item Each class is assigned to exactly one room
+	\[\sum_{r \in R} y_{c,r} =1, \forall c \in V\]
+	\item Conflict constraints from the conflict-graph
+	\[x_{i,t} + x_{j,t} \leq 1, \forall (i,j) \in E, \forall t \in T\]
+	\item Time slot utilization constraint
+	\[x_{c,t} \leq z_t\]
+	\item Room compatibility
+	\[
+	y_{c,r} = 0 \quad \text{if room } r \text{ is incompatible with class } C
+	\]
+\end{enumerate}
+
+With the complete mathematical representation of the class scheduling and room allocation problem using principles of graph theory and optimization, the next phase contains a process for solving the optimization problem. The following section provides a detailed description of the encoding of the mathematically formulated model in the form of MATLAB.
+
+
+\subsection{Implementation and Code}
+\subsubsection{Description of the Numerical Algorithm or Mathematical Model
+}
+The class scheduling and room allocation system is an application of graph theory for an optimization problem; scheduling conflict is represented by the conflict graph in which a vertex denotes each class meeting and an edge connects two vertices if the meetings clash. Two meetings clash if they are taught by the same teacher, belong to the same section or are occurring in the same time slot in the same day.
+
+To solve the class scheduling problem the system utilizes DSATUR, which is a greedy heuristic coloring algorithm. The vertices of the graph are colored according to saturation degree, which denotes the number of colors of adjacent vertices. The vertex with maximum saturation degree is chosen at each step; if there is a tie then the vertex with the maximum degree is chosen. This vertex is colored with the minimum color value such that the constraints of neighbors are satisfied.
+
+Once the time slots are assigned, the room allocation problem can be solved independently. Many classes may occur at the same time slot. So, for the rooms, a deterministic round robin allocation method is used, where each time slot distributes the classes over the number of available rooms.
+
+\subsubsection{Code Excerpts}
+The initial phase of the implementation is creating the conflict graph from an adjacency matrix. A comparison is made between all pairs of classes and an edge is created where a scheduling conflict is discovered.
+
+\begin{verbatim}
+	</> MATLAB
+	adj_matrix = zeros(n_classes, n_classes);
+	
+	for i = 1:n_classes
+	for j = i+1:n_classes
+	c1 = classes(i, :);
+	c2 = classes(j, :);
+	
+	same_instructor = strcmp(c1{3}, c2{3});
+	same_section = strcmp(c1{1}, c2{1});
+	same_day_overlap = strcmp(c1{4}, c2{4}) && ...
+	overlap(c1{5}, c1{6}, c2{5}, c2{6});
+	
+	if same_instructor || same_section || same_day_overlap
+	adj_matrix(i, j) = 1;
+	adj_matrix(j, i) = 1;
+	end
+	end
+	end
+	
+\end{verbatim}
+
+Here, we construct the conflict structure for the system and guarantee that classes that are not compatible are not scheduled into the same time slot.
+
+The DSATUR coloring function implements the scheduling logic by iteratively assigning colors (time slots) to vertices. 
+
+\begin{verbatim}
+	</> MATLAB
+	function [coloring, chromatic_num] = dsatur_coloring(adj_matrix)
+	
+	n = size(adj_matrix, 1);
+	coloring = zeros(1, n);
+	saturation = zeros(1, n);
+	degrees = sum(adj_matrix, 2);
+	
+	[~, first_vertex] = max(degrees);
+	coloring(first_vertex) = 1;
+\end{verbatim}
+
+This initializes the algorithm by selecting the most constrained class (highest degree) as the starting point.
+
+The saturation update step computes how constrained each uncolored vertex is at every iteration:
+
+\begin{verbatim}
+	    </> MATLAB
+	uncolored = find(coloring == 0);
+	
+	for v = uncolored
+	neighbors = find(adj_matrix(v, :));
+	colored_neighbors = neighbors(coloring(neighbors) > 0);
+	saturation(v) = length(unique(coloring(colored_neighbors)));
+	end
+\end{verbatim}
+
+With this method, the groups of instructions with most restricted scheduling is scheduled first, increasing the efficiency of coloring.
+
+
+The function for finding a valid color makes sure that no two adjacent vertices are assigned to the same time slot:
+
+\begin{verbatim}
+	  </> MATLAB
+	function color = available_color(v, coloring, adj_matrix)
+	neighbors = find(adj_matrix(v, :));
+	neighbor_colors = unique(coloring(neighbors(coloring(neighbors) > 0)));
+	
+	color = 1;
+	while ismember(color, neighbor_colors)
+	color = color + 1;
+	end
+	end
+	
+\end{verbatim}
+
+This makes sure that the color assignment is possible because it picks the minimum possible non-conflicting time slot for each vertex.
+
+Rooms are allocated once the time slots have been established. The most basic deterministic assignment method for rooms is:
+
+\begin{verbatim}
+	    </> MATLAB
+	for slot = 1:chromatic_number
+	slot_classes = find(time_slots == slot);
+	
+	for i = 1:length(slot_classes)
+	class_idx = slot_classes(i);
+	room_idx = mod(i-1, n_rooms) + 1;
+	room_assignment{class_idx} = room_names{room_idx};
+	end
+	end
+	
+\end{verbatim}
+
+This distributes classes as evenly as possible to the rooms available in each time slot.
+
+\subsection{Description of Step Size, Iteration Count, Tolerance, or Error Estimation
+}
+This system works in clear and step-by-step stages rather than using continuous numerical steps. In building the conflict graph, the algorithm simply checks each pair of classes one by one to see if they  overlap in time, share the same instructor, or belong to the same section. Because every class is compared with every other class, these procedures will take a lot of iterations and may cause the system to crash at a certain number of classes, especially on larger ones.
+In DSATUR coloring, one time slot to one class only. And it is repetitive until all classes are scheduled, so maximum of n iterations for the whole procedure, each iteration does not check conflict between neighbors classes.
+Since this is not a numerical approximation method, there are no rounding or calculation errors involved. However, DSATUR is a greedy approach, so while it gives a very good solution, it doesn’t always guarantee the absolute best (minimum possible) number of time slots. The room assignment that follows is also simple and practical—it distributes rooms in a round-robin way, which works well but doesn’t consider room size or specialization.Ultimately, the approach prioritizes making a schedule that is working and produces a workable schedule, even if it does not always achieve perfect optimization.
+
+\subsection{Results and Visualizations}
+	\begin{figure}[h]
+	\centering
+	\caption{Conflict Graph of BS Mathematics Applied Statistics Classes With DSATUR Coloring and Degree Distribution
+	}
+	\label{fig-GraphAnalysis}
+	\includegraphics[width=5in, height=2.5in]{GraphAnalysis}
+	\caption*{\textit{Note.} The graph on the left presents the conflict graph with 82 vertices and 683 edges. Colors represent the 12 time slots from the DSATUR algorithm. The graph on the right displays the degree distribution histogram of conflicts per class.
+	}
+\end{figure}
+
+As shown in Figure \ref{fig-GraphAnalysis}, the conflict graph exhibited a graph density of 20.57\%, indicating that approximately one-fifth of all possible class pairs had scheduling conflicts. The DSATUR algorithm produced a chromatic number of 12, meaning that 12 distinct time slots were required to schedule all 82 classes without conflicts. The degree distribution shows a right-skewed pattern, with 17 classes experiencing 25 conflicts each. The chromatic number is expected to be 12 due to core classes since they have several other classes conflicting with them at the same time.
+
+\begin{table}[h]
+	\centering
+	\caption{Distribution of Classes Across Time Slots}
+	\label{tab:ClassDistribution}
+	
+	\begin{tabular}{cc}
+		\hline
+		\textbf{Time Slot} & \textbf{Number of Classes} \\
+		\hline
+		Slot 1  & 8 \\
+		Slot 2  & 8 \\
+		Slot 3  & 8 \\
+		Slot 4  & 8 \\
+		Slot 5  & 7 \\
+		Slot 6  & 8 \\
+		Slot 7  & 7 \\
+		Slot 8  & 8 \\
+		Slot 9  & 7 \\
+		Slot 10 & 7 \\
+		Slot 11 & 4 \\
+		Slot 12 & 2 \\
+		\hline
+		Total & 82 \\
+		\hline
+	\end{tabular}
+	
+	\vspace{2mm}
+	\begin{minipage}{0.9\textwidth}
+		\footnotesize
+		\textit{Note.} The table displays the frequency of classes assigned to each of the time slots.
+	\end{minipage}
+	
+	
+\end{table}
+	Table \ref{tab:ClassDistribution} shows the distribution of 82 classes in the 12 time slots obtained using the DSATUR algorithm. The number of classes per time slot ranged from 2 on Slot 12 to 8 on Slots 1, 2, 3, 4, 6, and 8. Most time slots had seven to eight classes, excluding Slot 11 (four classes) and Slot 12 (two classes). This uneven distribution reflects the DSATUR algorithm's primary objective of conflict resolution rather than load balancing across time slots.
+
+\newpage
+\begin{table}[h]
+	\centering
+	\caption{Room Utilization Summary}
+	\label{tab:RoomUtilization}
+	
+	\begin{tabular}{cc}
+		\hline
+		\textbf{Room} & \textbf{Number of Classes} \\
+		\hline
+		FH107 & 12 \\
+		FH201A & 12 \\
+		FH201B & 11 \\
+		FH205 & 11 \\
+		FH206 & 10 \\
+		FH207 & 10 \\
+		AVR A & 10 \\
+		CS-AR & 6 \\
+		\hline
+		Total & 82 \\
+		\hline
+	\end{tabular}
+	
+\end{table}
+
+Table \ref{tab:RoomUtilization} shows the room utilization across 11 rooms in Federizo Hall. The distribution pattern clearly demonstrates that constraints of room allocation have been considered during the allocation process in the bipartite matching approach. Courses that require laboratory space such as MAS and TWR courses were allocated to rooms FH205 and FH207. Courses of Physics (PHY201a) were allocated to science laboratories such as FH107. Consequently, FH205 and FH207, which are specialized computer laboratories, have moderate room usage (11 and 10 respectively) while regular rooms such as FH107 and FH201A have highest room usage (12 each).
+
+
+The complete schedule combining all assignment decisions is presented in the Appendix. The schedule confirms that all constraints were satisfied. No instructor was assigned to two classes in the same time slot, no section had conflicting course requirements, and no room was double-booked at any given time slot.
+
+

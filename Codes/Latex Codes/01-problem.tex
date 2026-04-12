@@ -1,0 +1,32 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% THE PROBLEM AND ITS BACKGROUND                                  %%
+%% This section establishes why the paper exists.                  %%
+%% It provides the contextual foundation of the exposition paper.  %%
+%% It explains the real-life situation, system, or theoretical     %%
+%% setting from which the problem arises and motivates why the     %%
+%% topic is worth studying.                                        %%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Introduction}
+Class Scheduling and room assignment requires consideration of multiple factors and is one of the recurring challenges that academic institutions face, as it demands a conflict-free allocation of specific time slots and rooms. This problem directly impacts the quality of education and must satisfy real constraints of each case \cite{Rashidi2015}. In every semester, several constraints must be taken into account, such as the availability of instructors, class sizes, and time limitations. The presence of these constraints makes class scheduling difficult in a limited time period and might cause issues if it is not satisfied properly \cite{Sunanto2022}.  
+
+According to \cite{Moghimi2025}, the teacher and student load are critical components of the academic environment, as inefficient scheduling may compromise the faculty’s well-being and student engagement. As students and faculty continue to increase in the university, the traditional scheduling methods will take a significant amount of time and energy. While a traditional manual approach can create schedules, it is, however, time-consuming and prone to human error. Given the challenges of traditional scheduling, a different approach must be implemented to create course schedules that ensure the effective and efficient use of available resources are optimally utilized \cite{KehSarmiento2024}.  
+
+Many institutions also experience challenges in optimizing classroom assignments due to the complexity involved in scheduling and a number of restrictions that must be addressed. Graph-theoretical methods can model and optimize scheduling issues. This method enhances visualization and optimization by using network flows and shortest-path algorithms \cite{Yalal2024}. A more efficient system can be generated while maximizing the utilization of available rooms and time slots.
+
+An efficient class schedule and room assignment can be achieved by utilizing a graph-theoretic mathematical model. The goal of this paper is to assign each class a time slot and a room such that all constraints are satisfied and optimize resource utilization. This paper presents a Mathematical Modeling and Graph Theory approach that uses the application of conflict-graph coloring and bipartite matching approach \cite{Sunanto2022}. Graph coloring is the assignment of different colors to the vertices of a graph \cite{Kobourov2017}. In class scheduling, it ensures that schedules will not overlap with one another. Through this method, the study aims to transform scheduling problems into an optimization model that minimize conflicts in rooms and courses, maximizes the utilization of rooms by bipartite matching, and incorporate the instructors’ availability \cite{Ouassou2025}.  
+
+This study applies the two-stage method presented and validated by Dandashi and Al-Mouhamed (2010). The first stage is to generate the conflict graph for the BS Mathematics courses in Federizo Hall, where each vertex represents a distinct class represented by the triplet (section, subject, instructor), and edges represent conflicts due to instructors and student cohorts. Next, the DSATUR method is used to find the time slot for the classes \cite{Sunanto2022}.  
+
+Second, the allocation of the rooms will be modeled as a bipartite matching problem for every time slot. This will then be used to match the courses with the respective rooms that have the same capacity and characteristics, thus producing a schedule that is feasible from a logistical standpoint considering the limitations of Federizo Hall.  
+
+Through the application of these methods to the local data of Bulacan State University - College of Science Mathematics Department, the study proposes class and room scheduling through computational methods that integrate algorithms and optimization strategies. This framework is designed to address the Mathematics Department’s specific challenges and a reproducible scheduling method for the program. This study seeks to generate a conflict-free schedule for the program that maximizes the space utilization and can be a guidance for algorithmic scheduling optimization for similar programs and buildings.
+
+
+\subsection{Objectives}	
+Federizo Hall is one of the buildings in Bulacan State University (Main Campus) that has multiple colleges that share limited laboratories, classrooms, and other facilities 1 that can increase the possibilities of scheduling conflicts among the different courses. Specifically, this paper aims to achieve the following objectives:
+\begin{enumerate}
+	\item To optimize room assignments based on class size, availability of instructors, and time constraints.
+	\item To resolve scheduling conflicts in the BS Mathematics - Applied Statistics program using conflict graphs and graph coloring techniques.
+	\item To avoid overlapping schedules of the instructors and rooms.
+	\item To formulate the class scheduling and room assignment problem as a constrained optimization model.
+\end{enumerate} 
