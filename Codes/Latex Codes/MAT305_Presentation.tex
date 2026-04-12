@@ -1,0 +1,750 @@
+\documentclass{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath, amssymb}
+\usepackage{verbatim}
+\usepackage{colortbl}
+
+% ============================================================================
+% GREEN THEME DEFINITIONS
+% ============================================================================
+\definecolor{mygreen}{rgb}{0.180,0.416,0.286}  % NNU Green
+\definecolor{lightgreen}{rgb}{0.6,0.8,0.6}
+\definecolor{darkgreen}{rgb}{0.1,0.3,0.1}
+
+% Theme setup
+\setbeamercolor{title}{fg=white, bg=mygreen}
+\setbeamercolor{frametitle}{fg=white, bg=mygreen}
+\setbeamercolor{structure}{fg=mygreen}
+\setbeamercolor{normal text}{fg=black}
+\setbeamercolor{alerted text}{fg=mygreen}
+\setbeamercolor{block title}{fg=white, bg=mygreen}
+\setbeamercolor{block body}{fg=black, bg=lightgreen!20}
+\setbeamercolor{block title example}{fg=white, bg=darkgreen}
+\setbeamercolor{block body example}{fg=black, bg=lightgreen!10}
+\setbeamercolor{block title alerted}{fg=white, bg=mygreen!70!black}
+\setbeamercolor{block body alerted}{fg=black, bg=mygreen!10}
+\setbeamercolor{footline}{fg=white, bg=mygreen}
+\setbeamercolor{page number in head/foot}{fg=white}
+
+% IMPORTANT: Remove author from footer by clearing head/foot templates
+\setbeamertemplate{headline}{}
+\setbeamertemplate{footline}{
+    \leavevmode%
+    \hbox{%
+        \begin{beamercolorbox}[wd=\paperwidth,ht=2.5ex,dp=1.125ex,center]{footline}%
+            \usebeamerfont{page number in head/foot}%
+            \insertframenumber/\inserttotalframenumber
+        \end{beamercolorbox}%
+    }%
+    \vskip0pt%
+}
+
+% Font settings
+\setbeamerfont{frametitle}{size=\large, series=\bfseries}
+\setbeamerfont{title}{size=\Large, series=\bfseries}
+\setbeamerfont{author}{size=\normalsize}
+\setbeamerfont{institute}{size=\small}
+
+% Navigation symbols removed
+\setbeamertemplate{navigation symbols}{}
+
+% Block styles
+\setbeamertemplate{blocks}[rounded][shadow=true]
+
+% Itemize symbols
+\setbeamertemplate{itemize items}[triangle]
+\setbeamertemplate{enumerate items}[circle]
+
+% Table of contents style
+\setbeamertemplate{section in toc}[sections numbered]
+\setbeamertemplate{subsection in toc}[subsections numbered]
+
+% ============================================================================
+% TITLE AND AUTHOR INFORMATION
+% ============================================================================
+\title{A Graph Theoretic Mathematical Model for Class Scheduling and Room Recommendation of College of Science in Federizo Hall during the 1st Semester A.Y. 2025-2026}
+\author{
+    Caparas \\ Carpentero \\ De Luna \\ Gingco \\ Porras \\ Reyes
+}
+\institute{Bulacan State University}
+\date{April 12, 2026}
+
+\begin{document}
+
+% ============================================================================
+% TITLE FRAME
+% ============================================================================
+{
+\setbeamertemplate{background canvas}[vertical shading][bottom=white,top=lightgreen!30]
+\begin{frame}[plain]
+\centering
+\vspace{1cm}
+
+% Title box
+\begin{beamercolorbox}[rounded=true,shadow=true,wd=0.9\paperwidth,center]{title}
+\usebeamerfont{title}
+\parbox{0.85\paperwidth}{\centering \textbf{A Graph Theoretic Mathematical Model for Class Scheduling and Room Recommendation of College of Science in Federizo Hall during the 1st Semester A.Y. 2025-2026}}
+\end{beamercolorbox}
+
+\vspace{1.2cm}
+
+% Authors
+{\large \textbf{Authors:}}\\
+\vspace{0.2cm}
+{\large
+Caparas \\
+Carpentero \\
+De Luna \\
+Gingco \\
+Porras \\
+Reyes
+}
+
+\vspace{1cm}
+
+% Institute
+{\large \textbf{Bulacan State University}}
+
+\vspace{0.5cm}
+
+% Date
+{\small April 12, 2026}
+
+\vspace{1cm}
+
+% Decorative line
+\textcolor{mygreen}{\rule{5cm}{2pt}}
+
+\end{frame}
+}
+
+% ============================================================================
+% OUTLINE FRAME
+% ============================================================================
+\begin{frame}{Outline}
+\tableofcontents
+\end{frame}
+% ============================================================================
+% SECTION 1: INTRODUCTION
+% ============================================================================
+\section{Introduction}
+
+\begin{frame}{Introduction}
+\begin{itemize}
+    \item This study focuses on developing a \textbf{Graph Theoretic Mathematical Model} for class scheduling and room assignment in an academic institution
+    \item Specifically designed for the \textbf{BS Mathematics - Applied Statistics} program in \textbf{Federizo Hall}
+    \item Involves assigning courses, instructors, time slots, and rooms while avoiding conflicts
+    \item A graph-theoretic mathematical model is used to represent and solve the scheduling problem
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Problem Statement}
+\begin{itemize}
+    \item Traditional manual scheduling is:
+    \begin{itemize}
+        \item \textbf{Time-consuming}
+        \item \textbf{Prone to errors}
+    \end{itemize}
+    \item Increasing number of classes and students makes scheduling more complex
+    \item There is a need for a systematic and efficient method to:
+    \begin{itemize}
+        \item Avoid scheduling conflicts
+        \item Optimize the use of rooms and time slots
+    \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Objectives}
+\begin{block}{Main Objectives}
+\begin{enumerate}
+    \item To optimize room assignments based on class size, availability of instructors, and time constraints
+    \item To resolve scheduling conflicts using \textbf{conflict graphs} and \textbf{graph coloring techniques}
+    \item To avoid overlapping schedules of instructors and rooms
+    \item To formulate the class scheduling and room assignment problem as a \textbf{constrained optimization model}
+\end{enumerate}
+\end{block}
+\end{frame}
+
+% ============================================================================
+% SECTION 2: PRELIMINARIES - GRAPH THEORY
+% ============================================================================
+\section{Preliminaries: Graph Theory}
+
+\begin{frame}{Preliminaries}
+\begin{definition}[Graph]
+A graph is defined as:
+\[
+\mathbf{G} = (\mathbf{V}, \mathbf{E})
+\]
+where:
+\begin{itemize}
+    \item \(\mathbf{V}\) (Vertices): represent classes
+    \item \(\mathbf{E}\) (Edges): represent conflicts between classes
+\end{itemize}
+\end{definition}
+\vspace{0.5cm}
+Used to model real-world systems such as scheduling
+\end{frame}
+
+\begin{frame}{Graph Coloring \& Chromatic Number}
+\begin{block}{Graph Coloring}
+\begin{itemize}
+    \item Assigns \textbf{colors} to vertices
+    \item \textbf{Rule}: Adjacent vertices must have different colors
+    \item In this study: each color represents a \textbf{time slot}
+\end{itemize}
+\end{block}
+\begin{alertblock}{Chromatic Number}
+\[
+\chi(G) = \text{minimum number of colors needed}
+\]
+\end{alertblock}
+\end{frame}
+
+\begin{frame}{Conflict Graph for Scheduling}
+\begin{definition}[Conflict Graph]
+\[
+G_C = (V_C, E_C)
+\]
+\begin{itemize}
+    \item \(V_C\): classes
+    \item \(E_C\): edge exists if two classes \textbf{cannot} be scheduled together
+\end{itemize}
+\end{definition}
+\vspace{0.3cm}
+\textbf{Conflicts occur when:}
+\begin{itemize}
+    \item Same instructor
+    \item Overlapping students
+    \item Scheduling constraints
+\end{itemize}
+\vspace{0.3cm}
+\centering
+\textcolor{mygreen}{\textbf{If two vertices are connected, they cannot be scheduled at the same time}}
+\end{frame}
+
+\begin{frame}{Bipartite Graph \& Room Assignment}
+\begin{block}{Room Assignment Process}
+After assigning time slots, rooms are assigned using a \textbf{bipartite graph}:
+\begin{itemize}
+    \item For each time slot \(t\), define:
+    \begin{itemize}
+        \item \(U_t\): classes scheduled at time \(t\)
+        \item \(W_t\): available rooms
+    \end{itemize}
+    \item Edges connect classes to compatible rooms
+\end{itemize}
+\end{block}
+\begin{example}
+Apply \textbf{maximum matching} to:
+\begin{itemize}
+    \item Assign each class to a room
+    \item Ensure capacity and room type are satisfied
+\end{itemize}
+\end{example}
+\end{frame}
+
+% ============================================================================
+% SECTION 3: REAL-LIFE APPLICATIONS
+% ============================================================================
+\section{Real-Life Applications}
+
+\begin{frame}{Real-Life Applications}
+\begin{itemize}
+    \item Scheduling problems are one of the most complex tasks for a university administration, as they require optimization problems
+    \item Uses graph theory concepts to model class scheduling and room assignments
+    \item Formulates and solves the problem as a \textbf{binary integer programming optimization model}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Figure 1: Conflict Graph}
+\begin{figure}
+\centering
+\includegraphics[width=0.8\textwidth]{f1.png}
+\caption{Conflict Graph of BS Mathematics Applied Statistics Classes Showing DSATUR Time Slot Assignments}
+\end{figure}
+\end{frame}
+
+\begin{frame}{Figure 2: Bipartite Graph}
+\begin{figure}
+\centering
+\includegraphics[width=0.3\textwidth]{f2.png}
+\caption{Bipartite Graph of BS Mathematics Applied Statistics Classes and Assigned Rooms}
+\end{figure}
+\end{frame}
+% ============================================================================
+% SECTION 4: MATHEMATICAL MODEL
+% ============================================================================
+\section{Mathematical Model}
+\begin{frame}{Mathematical Equation Model}
+\begin{block}{Binary Linear Programming Approach}
+Uses binary linear programming with decision variables for time slot and room assignments, incorporating constraints from the conflict graph and room availability, and an objective function that minimizes time slots while maximizing room utilization.
+\end{block}
+
+\vspace{0.3cm}
+
+\textbf{Graph Representation}
+\[
+G = (V, E)
+\]
+
+\vspace{0.3cm}
+
+\textbf{Defining the Variables}
+\begin{itemize}
+    \item $T = \{1, 2, \ldots, m\}$ be a set of time slots (e.g., $m = 12$ based on chromatic number)
+    \item $R = \{1, 2, \ldots, r\}$ be a set of rooms in Federizo Hall
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Decision Variables}
+
+\begin{block}{Decision Variables}
+\begin{itemize}
+    \item \textbf{Time Slot Assignment:}
+    \[
+    x_{c,t} = \begin{cases} 1 & \text{if class } c \text{ is assigned to time slot } t \\ 0 & \text{otherwise} \end{cases}
+    \]
+    \item \textbf{Room Assignment:}
+    \[
+    y_{c,r} = \begin{cases} 1 & \text{if class } c \text{ is assigned to room } r \\ 0 & \text{otherwise} \end{cases}
+    \]
+    \item \textbf{Time Slot Usage:}
+    \[
+    z_t = \begin{cases} 1 & \text{if time slot } t \text{ is used} \\ 0 & \text{otherwise} \end{cases}
+    \]
+\end{itemize}
+\end{block}
+\end{frame}
+
+\begin{frame}{Objective Function}
+\begin{block}{Objective}
+\[
+\min \sum_{t \in T} z_t
+\]
+or
+\[
+\min \sum_{t \in T} \mathbf{1}[\exists i \text{ s.t. } x_{c,t} = 1]
+\]
+\end{block}
+\end{frame}
+
+\begin{frame}{Constraints}
+\begin{block}{Scheduling Constraints}
+\begin{enumerate}
+   \item \[
+    \sum_{t \in T} x_{c,t} = 1, \quad \forall c \in V
+    \]
+    \item \[
+    \sum_{r \in R} y_{c,r} = 1, \quad \forall c \in V
+    \]   
+    \item \[
+    x_{i,t} + x_{j,t} \leq 1, \quad \forall (i,j) \in E, \quad \forall t \in T
+    \]
+    \item \[
+    x_{c,t} \leq z_t
+    \]
+    \item \[
+    y_{c,r} = 0
+    \]
+\end{enumerate}
+\end{block}
+\end{frame}
+
+% Implementation and Code
+\begin{frame}{Mathematical Model}
+
+\textbf{Scheduling modeled as a graph problem}
+
+\vspace{0.5em}
+
+\begin{itemize}
+    \item Each class = vertex
+    \item Conflict between classes = edge
+\end{itemize}
+
+\vspace{0.5em}
+
+\textbf{Conflicts occur when:}
+\begin{itemize}
+    \item Same instructor
+    \item Same section
+    \item Overlapping time on same day
+\end{itemize}
+
+\end{frame}
+
+\begin{frame}{DSATUR Algorithm}
+\begin{block}{Scheduling Method}
+\begin{itemize}
+    \item Greedy graph coloring algorithm
+    \item Assigns time slots (colors)
+\end{itemize}
+\end{block}
+
+\vspace{0.3cm}
+
+\begin{block}{Selection Rule}
+\begin{itemize}
+    \item Highest saturation degree
+    \item Break ties using highest degree
+\end{itemize}
+\end{block}
+\end{frame}
+
+\begin{frame}{DSATUR Initialization}
+\begin{block}{Start Step}
+\begin{figure}
+\centering
+\includegraphics[width=0.6\textwidth]{f4.png}
+\end{figure}
+\end{block}
+
+\vspace{0.3cm}
+
+\begin{itemize}
+    \item Begin with the\textbf{ most constrained class}
+    \item Improves efficiency of scheduling
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Saturation Update}
+\textbf{Purpose:}
+\begin{itemize}
+    \item Measure how restricted each class is
+\end{itemize}
+
+\vspace{0.3cm}
+
+\begin{figure}
+\centering
+\includegraphics[width=0.6\textwidth]{f5.png}
+\end{figure}
+
+\vspace{0.3cm}
+
+\textbf{Insight:}
+\begin{itemize}
+    \item Prioritize classes with fewer available time slots
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Room Allocation}
+\textbf{After Scheduling:}
+\begin{itemize}
+    \item Assign rooms per time slot
+    \item Use round-robin method
+\end{itemize}
+
+\vspace{0.3cm}
+
+\begin{figure}
+\centering
+\includegraphics[width=0.6\textwidth]{f6.png}
+\end{figure}
+
+\vspace{0.3cm}
+
+\textbf{Result:}
+\begin{itemize}
+    \item Even distribution of classes across rooms
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Algorithm Characteristics}
+
+\textbf{Iteration \& Process}
+
+\vspace{0.5em}
+
+\begin{itemize}
+    \item Conflict graph: compares all class pairs $\rightarrow O(n^2)$
+\end{itemize}
+
+\vspace{0.5em}
+
+\textbf{DSATUR:}
+\begin{itemize}
+    \item Maximum of $n$ iterations
+    \item One class scheduled per step
+\end{itemize}
+
+\end{frame}
+
+\begin{frame}{Limitations and Conclusion}
+
+\begin{block}{Limitations}
+\begin{itemize}
+    \item DSATUR is greedy
+    \begin{itemize}
+        \item May not produce the minimum number of time slots
+    \end{itemize}
+    \vspace{0.2cm}
+    \item Room assignment:
+    \begin{itemize}
+        \item Does not consider room size or specialization
+    \end{itemize}
+    \vspace{0.2cm}
+    \item Conflict graph construction:
+    \begin{itemize}
+        \item Computationally expensive for large datasets \( O(n^2) \)
+    \end{itemize}
+\end{itemize}
+\end{block}
+
+\begin{block}{Conclusion}
+\begin{itemize}
+    \item Generates a feasible and efficient schedule
+    \item Ensures conflict-free class assignments
+    \item Uses a practical and implementable approach
+    \item Trade-off:
+    \begin{itemize}
+        \item Efficiency over perfect optimization
+    \end{itemize}
+\end{itemize}
+\end{block}
+
+\end{frame}
+
+\begin{frame}{Results}
+\begin{figure}
+\centering
+\includegraphics[width=0.8\textwidth]{f7.png}
+\caption{Conflict Graph of BS Mathematics Applied Statistics Classes With DSATUR Coloring and Degree Distribution}
+\end{figure}
+\end{frame}
+
+\begin{frame}{Distribution of Classes Across Time Slots}
+\begin{table}
+\begin{tabular}{|l|c|}
+\hline
+\textbf{Time Slot} & \textbf{Number of Classes} \\
+\hline
+Slot 1 & 9 \\
+Slot 2 & 9 \\
+Slot 3 & 8 \\
+Slot 4 & 8 \\
+Slot 5 & 7 \\
+Slot 6 & 8 \\
+Slot 7 & 7 \\
+Slot 8 & 8 \\
+Slot 9 & 8 \\
+Slot 10 & 7 \\
+Slot 11 & 5 \\
+Slot 12 & 2 \\
+\hline
+\textbf{Total} & \textbf{82} \\
+\hline
+\end{tabular}
+\end{table}
+\end{frame}
+
+\begin{frame}{Room Utilization Summary}
+\begin{table}
+\centering
+\begin{tabular}{|l|c|}
+\hline
+\textbf{Room} & \textbf{Number of Classes} \\
+\hline
+FH107 & 12 \\
+FH201A & 12 \\
+FH201B & 13 \\
+FH205 & 15 \\
+FH206 & 14 \\
+FH207 & 11 \\
+AVRA & 10 \\
+CS-AR & 7 \\
+\hline
+\textbf{Total} & \textbf{94} \\
+\hline
+\end{tabular}
+\caption{Room Utilization Summary - Federizo Hall}
+\end{table}
+\end{frame}
+
+\begin{frame}{Analysis \& Discussion}
+\begin{block}{Implementation Summary}
+\begin{itemize}
+    \item 82 classes from BS Mathematics – Applied Statistics program
+    \item Two-stage model applied:
+    \begin{itemize}
+        \item Stage 1: Conflict graph coloring (DSATUR algorithm)
+        \item Stage 2: Bipartite matching for room allocation
+    \end{itemize}
+\end{itemize}
+\end{block}
+\end{frame}
+
+\begin{frame}{Analysis \& Discussion }
+\begin{table}
+\centering
+\begin{tabular}{|l|c|}
+\hline
+\textbf{Metric} & \textbf{Value} \\
+\hline
+Vertices (classes) & 82 \\
+Edges (conflicts) & 683 \\
+Graph Density & 20.57\% \\
+\hline
+\end{tabular}
+\end{table}
+\end{frame}
+
+\begin{frame}{Analysis \& Discussion}
+\begin{block}{Degree Distribution}
+\begin{itemize}
+    \item Right-skewed distribution observed
+    \item 17 classes were involved in 25 conflicts each
+\end{itemize}
+\end{block}
+
+\begin{alertblock}{Implication}
+\begin{itemize}
+    \item These highly restrictive classes are typically core courses required by multiple sections
+    \item They serve as scheduling bottlenecks
+    \item They define the minimum number of time slots required
+\end{itemize}
+\end{alertblock}
+\end{frame}
+
+\begin{frame}{DSATUR Algorithm Output}
+\begin{block}{Chromatic Number: 12 \textcolor{mygreen}{\textbf{12}}}
+\begin{itemize}
+    \item 12 time slots are necessary and sufficient to schedule all 82 classes without conflict
+    \item Aligns with theoretical predictions
+    \item Core courses create many conflicts, defining the lower bound of the chromatic number
+\end{itemize}
+\end{block}
+\end{frame}
+
+\begin{frame}{Distribution of Classes Across Time Slots}
+\begin{table}
+\centering
+\begin{tabular}{|l|c|}
+\hline
+\textbf{Time Slot} & \textbf{Number of Classes} \\
+\hline
+Slot 1 & 9 \\
+Slot 2 & 9 \\
+Slot 11 & 5 \\
+Slot 12 & 2 \\
+\hline
+\end{tabular}
+\end{table}
+\end{frame}
+
+\begin{frame}{Understanding the Uneven Distribution}
+\begin{block}{Why is the distribution uneven?}
+\begin{itemize}
+    \item DSATUR prioritizes resolving conflicts (adjacency constraints)
+    \item Secondary goals like load balancing are not considered
+    \item The algorithm tolerates underutilization of some time slots as a by-product of achieving a conflict-free schedule
+\end{itemize}
+\end{block}
+\end{frame}
+
+\begin{frame}{Bipartite Matching - Room Assignment}
+\begin{block}{Room Assignment Results (Federizo Hall - 11 Rooms)}
+\begin{table}
+\centering
+\begin{tabular}{|l|c|}
+\hline
+\textbf{Room} & \textbf{Number of Classes} \\
+\hline
+FH205 (Laboratory) & 15 \\
+FH206 & 14 \\
+FH201B & 13 \\
+AVR A (Specialized) & 10 \\
+CS-AR (Specialized) & 7 \\
+\hline
+\end{tabular}
+\end{table}
+\end{block}
+\end{frame}
+
+\begin{frame}{Room Compatibility Constraints}
+\begin{block}{How the Model Respects Room Limitations}
+\begin{itemize}
+    \item \textbf{Specialized rooms (AVR A, CS-AR)} 
+    \begin{itemize}
+        \item Limited to courses requiring special equipment or setups
+    \end{itemize}
+    \vspace{0.3cm}
+    \item \textbf{General-purpose classrooms (FH107, FH201A, FH201B, FH205, FH206, FH207)}
+    \begin{itemize}
+        \item Serve a wider variety of courses
+    \end{itemize}
+\end{itemize}
+\end{block}
+\end{frame}
+
+\begin{frame}{Validation of Hard Constraints}
+\begin{table}
+\centering
+\begin{tabular}{|l|c|}
+\hline
+\textbf{Constraint} & \textbf{Status} \\
+\hline
+Same instructor in same time slot & \textcolor{blue}{NOT violated} \\
+Conflicting course requirements at same time & \textcolor{blue}{NOT violated} \\
+Double-booked rooms & \textcolor{blue}{NOT violated} \\
+\hline
+\end{tabular}
+\end{table}
+\end{frame}
+% ============================================================================
+% SECTION 10: CONCLUSION
+% ============================================================================
+\section{Conclusion}
+
+\begin{frame}{Summary}
+\begin{block}{What This Study Addressed}
+\begin{itemize}
+    \item This study addressed the problem of class scheduling and room assignment using \textbf{a graph-theoretic approach}. 
+    \item A conflict graph was used to represent scheduling conflicts, while graph coloring (DSATUR) assigned time slots.
+    \item A room assignment method was applied to allocate available rooms to classes. 
+\end{itemize}
+\end{block}
+\begin{exampleblock}{The model was tested on:}
+\begin{itemize}
+    \item \textbf{82 classes} and \textbf{683 conflicts}
+    \item \textbf{Result}: All constraints (instructor, section, and room) were satisfied
+\end{itemize}
+\end{exampleblock}
+\end{frame}
+
+\begin{frame}{Conclusion}
+\begin{block}{Key Takeaways}
+\begin{itemize}
+    \item The study shows that graph theory is an \textbf{effective and efficient tool} for solving scheduling problems.
+    \item It provides a systematic and reproducible alternative to manual scheduling.
+    \item The model can be adapted and applied to other departments or institutions.
+    \item Ensures \textbf{conflict-free class assignments}
+\end{itemize}
+\end{block}
+\end{frame}
+
+
+% REFERENCES
+\section{References}
+
+\begin{frame}{References}
+\begin{thebibliography}{9}
+\bibitem{bondy} Bondy, J.A. \& Murty, U.S.R. (2008). \emph{Graph Theory}. Springer.
+\bibitem{burke} Burke, E.K. \& Kendall, G. (2014). \emph{Search Methodologies: Introductory Tutorials in Optimization and Decision Support Techniques}. Springer.
+\bibitem{dsatur} Brélaz, D. (1979). New methods to color the vertices of a graph. \emph{Communications of the ACM}, 22(4), 251-256.
+\bibitem{chartrand} Chartrand, G. \& Zhang, P. (2012). \emph{A First Course in Graph Theory}. Dover Publications.
+\end{thebibliography}
+\end{frame}
+
+% ============================================================================
+% THANK YOU FRAME
+% ============================================================================
+\begin{frame}{Thank You!}
+\centering
+\Huge \textcolor{mygreen}{Thank You!}
+\vspace{1cm}
+\end{frame}
+
+
+\end{document}
